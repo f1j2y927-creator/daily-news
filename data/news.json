@@ -1,0 +1,350 @@
+{
+  "generated_at": "2026-12-24T21:52:39.713725+08:00",
+  "generated_at_cst": "2026-12-24 21:52",
+  "categories": [
+    {
+      "key": "newmedia",
+      "title": "新媒体运营",
+      "items": [
+        {
+          "title": "实战分享：从0到1手搓一个 Agent Harness",
+          "link": "https://www.woshipm.com/ai/6516653.html",
+          "summary": "agent loop、tool call、MCP、subagent、上下文压缩，这些词很常见，但我并不清楚它们的底层代码，总感觉理解不够深刻，于是参考 dsh 从 0 写了一个最小实现，从一次 llm http 请求开始，一步步长成一个能调",
+          "date_iso": "2026-12-24T11:26:31+00:00",
+          "date": "2026-12-24 19:26",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "企微剧透大圆收费计划：按消耗AI点数收费，最低98元/年",
+          "link": "https://www.yunyingpai.com/news/1073317.html",
+          "summary": "企业微信 AI 助理「大圆」开始内测商业化，客户端高级功能里出现 AI点数价格档位：最低 1800点 98 元 […]",
+          "date_iso": "2026-12-24T11:26:14+00:00",
+          "date": "2026-12-24 19:26",
+          "source": "运营派"
+        },
+        {
+          "title": "AI大厂，集体盯上了用户的“嘴”？",
+          "link": "https://www.woshipm.com/ai/6516651.html",
+          "summary": "对于绝大多数职场人来说，每天上班还是键盘、鼠标、触摸板来回框框一顿操作是常态了。毕竟这套交互方式，我们已经用了几十年。 不过，最近国内外AI大厂的一系列动作，让我觉得未来的办公方式可能真的会发生一些变化。 昨天，CNBC发了一篇挺有意思的报",
+          "date_iso": "2026-12-24T11:22:06+00:00",
+          "date": "2026-12-24 19:22",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "AI办公是操作系统级别的变革吗？",
+          "link": "https://www.yunyingpai.com/news/1073266.html",
+          "summary": "AI 办公产品都爱自称操作系统，文章对照 IBM、Windows 与谷歌等历史案例，认为 AI 办公确有自下而 […]",
+          "date_iso": "2026-12-24T10:39:02+00:00",
+          "date": "2026-12-24 18:39",
+          "source": "运营派"
+        },
+        {
+          "title": "上线不到4个月，豆包工作凭什么后来居上？",
+          "link": "https://www.yunyingpai.com/news/1073264.html",
+          "summary": "豆包工作上线不到 4个月 日活破 1200万，飞书与豆包工作 ARR 合计 65亿。文章从地铁机场投放、豆姐形 […]",
+          "date_iso": "2026-12-24T09:49:01+00:00",
+          "date": "2026-12-24 17:49",
+          "source": "运营派"
+        },
+        {
+          "title": "WorkBuddy接入Hy4.1 flash，限免至明年1月底",
+          "link": "https://www.yunyingpai.com/news/1073315.html",
+          "summary": "腾讯混元发布并开源轻量模型 Hy4.1 flash，将 WorkBuddy Harness 引入强化学习训练， […]",
+          "date_iso": "2026-12-24T09:26:11+00:00",
+          "date": "2026-12-24 17:26",
+          "source": "运营派"
+        },
+        {
+          "title": "腾讯混元 Hy4.1 flash 实测：比 DeepSeek 快四成，少烧一半 Token",
+          "link": "https://www.woshipm.com/ai/6516488.html",
+          "summary": "腾讯混元发布 Hy4.1 flash，在 WorkBuddy 首发。文章用十个真实办公任务对比 DeepSeek-V4.1-Flash：OSWorld 2.1 上 Token 消耗降 34%、任务成功率升 6.8%，PPT 与表格处理更快。",
+          "date_iso": "2026-12-24T09:20:44+00:00",
+          "date": "2026-12-24 17:20",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "让GPT翻完这一年的记录给我写了封信，我发现人与AI的关系彻底变了。",
+          "link": "https://www.woshipm.com/ai/6516490.html",
+          "summary": "把 2026 年一整年的聊天记录交给 GPT，它会写出怎样的年末来信？这封信翻出 7 月的追问和 5 月改 PPT 的细节，也串联起 160万、500万 与 228个 等年度数据，回看普通人这一年与 AI 关系的变化。 昨天下午三点多，我跟",
+          "date_iso": "2026-12-24T09:19:51+00:00",
+          "date": "2026-12-24 17:19",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "WorkBuddy积分不够？我发现了每个月白嫖15万积分的野路子！",
+          "link": "https://www.woshipm.com/ai/6516494.html",
+          "summary": "WorkBuddy 新接入 MiniMax-M4、Step-5、Qwen4-Max 等模型，积分烧得快。文章给出三步实操：注册科大讯飞桌面助手 Loomy，获取签到积分与下载体验额度，再把它配置成 WorkBuddy 自定义模型。 有没有像",
+          "date_iso": "2026-12-24T09:17:43+00:00",
+          "date": "2026-12-24 17:17",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "10 个真实任务实测 Hy4.1 flash，年底最让我惊喜的模型",
+          "link": "https://www.woshipm.com/ai/6516499.html",
+          "summary": "腾讯 Hy4.1 flash 在 WorkBuddy 首发并开放至明年一月底。10 个真实任务测试：复刻天坛、剪视频、做 PPT 与调研，并与 DeepSeek-V4.1-Flash 对比速度质量，记录 Token 消耗降低 34% 账单。",
+          "date_iso": "2026-12-24T09:17:16+00:00",
+          "date": "2026-12-24 17:17",
+          "source": "人人都是产品经理"
+        }
+      ]
+    },
+    {
+      "key": "internet",
+      "title": "互联网行业",
+      "items": [
+        {
+          "title": "MDC 前瞻：S5000 两万卡点亮之后，摩尔线程的下一步是冲刺十万卡",
+          "link": "https://www.infoq.cn/article/pivjDEOI7Md80TJMqav0?utm_source=rss&utm_medium=article",
+          "summary": "点击查看原文>",
+          "date_iso": "2026-12-24T19:10:59+00:00",
+          "date": "2026-12-25 03:10",
+          "source": "InfoQ 中文"
+        },
+        {
+          "title": "三线并进：2027年AI或将拓展企业任务边界，重塑组织形态",
+          "link": "https://www.infoq.cn/article/m606MAcsbeTJXsoVJU9V?utm_source=rss&utm_medium=article",
+          "summary": "点击查看原文>",
+          "date_iso": "2026-12-24T19:00:00+00:00",
+          "date": "2026-12-25 03:00",
+          "source": "InfoQ 中文"
+        },
+        {
+          "title": "让视频 AI 真正走进生产，火山引擎 AI 视频云的新答案",
+          "link": "https://www.infoq.cn/article/Il2JDxUoMkVl9rtV8swV?utm_source=rss&utm_medium=article",
+          "summary": "点击查看原文>",
+          "date_iso": "2026-12-24T18:43:09+00:00",
+          "date": "2026-12-25 02:43",
+          "source": "InfoQ 中文"
+        },
+        {
+          "title": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
+          "link": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article",
+          "summary": "点击查看原文>",
+          "date_iso": "2026-12-24T18:13:11+00:00",
+          "date": "2026-12-25 02:13",
+          "source": "InfoQ 中文"
+        },
+        {
+          "title": "电机换了，厂房还是旧的：智能组织到底要重建什么",
+          "link": "https://www.infoq.cn/article/IDzMqHJ6hRcAu0Bs9v8Y?utm_source=rss&utm_medium=article",
+          "summary": "点击查看原文>",
+          "date_iso": "2026-12-24T18:00:00+00:00",
+          "date": "2026-12-25 02:00",
+          "source": "InfoQ 中文"
+        },
+        {
+          "title": "管AI像带团队：一个内容主编的五层AI工作法｜企业AI应用场景案例",
+          "link": "https://www.infoq.cn/article/I3bSOeehIV0fRuf57fOF?utm_source=rss&utm_medium=article",
+          "summary": "点击查看原文>",
+          "date_iso": "2026-12-24T17:00:00+00:00",
+          "date": "2026-12-25 01:00",
+          "source": "InfoQ 中文"
+        },
+        {
+          "title": "所有 IoT 终端都值得被 AI 重做一遍",
+          "link": "https://www.infoq.cn/article/3EWp6pxHAFjII2tE6jNv?utm_source=rss&utm_medium=article",
+          "summary": "点击查看原文>",
+          "date_iso": "2026-12-24T16:04:25+00:00",
+          "date": "2026-12-25 00:04",
+          "source": "InfoQ 中文"
+        },
+        {
+          "title": "测了5套Skills、调了十几次提示词：ToB售前的专业，怎样被AI放大｜企业AI应用场景案例",
+          "link": "https://www.infoq.cn/article/xzOlUs0Gl76uEBkW27d3?utm_source=rss&utm_medium=article",
+          "summary": "点击查看原文>",
+          "date_iso": "2026-12-24T16:00:00+00:00",
+          "date": "2026-12-25 00:00",
+          "source": "InfoQ 中文"
+        },
+        {
+          "title": "平台建好了，员工却不会用？企业 AI 落地如何发挥长效价值？",
+          "link": "https://www.infoq.cn/article/cockclhIW8waaRCxvdVk?utm_source=rss&utm_medium=article",
+          "summary": "点击查看原文>",
+          "date_iso": "2026-12-24T15:00:00+00:00",
+          "date": "2026-12-24 23:00",
+          "source": "InfoQ 中文"
+        },
+        {
+          "title": "极客邦科技参编国标《数字化转型 数字人才技术能力和培养要求》 ：把“数字人才”这件事说清楚了",
+          "link": "https://www.infoq.cn/article/rADmzZSNGgcxChBfemXA?utm_source=rss&utm_medium=article",
+          "summary": "点击查看原文>",
+          "date_iso": "2026-12-24T14:00:00+00:00",
+          "date": "2026-12-24 22:00",
+          "source": "InfoQ 中文"
+        }
+      ]
+    },
+    {
+      "key": "beauty",
+      "title": "美妆护肤",
+      "items": [
+        {
+          "title": "Snap Into the Holidays With These Luxury Crackers",
+          "link": "https://wwd.com/fashion-news/fashion-scoops/holiday-crackers-fortnum-mason-harrods-selfridges-claridges-1239507812/",
+          "summary": "Dress up dinner party tables with these luxury crackers from department stores like Fortnum & Mason, Harrods, Selfridges",
+          "date_iso": "2026-12-24T12:56:25+00:00",
+          "date": "2026-12-24 20:56",
+          "source": "WWD"
+        },
+        {
+          "title": "Mariah Carey’s Christmas Style Includes Gucci Stiletto Boots and Heels With More Than 10,000 Crystals",
+          "link": "https://wwd.com/footwear-news/shoe-trends/mariah-carey-christmas-holiday-shoe-style-1239509829/",
+          "summary": "The \"Queen of Christmas\" brings her high-glamour approach to holiday dress on and offstage in Gucci, Giuseppe Zanotti an",
+          "date_iso": "2026-12-24T10:00:00+00:00",
+          "date": "2026-12-24 18:00",
+          "source": "WWD"
+        },
+        {
+          "title": "Known for Collectible Design and Interiors, Achille Salvagni Makes His Hospitality Debut",
+          "link": "https://wwd.com/home-design/interior-design/achille-salvagni-makes-hospitality-debut-le-graal-1239507811/",
+          "summary": "The Rome-based designer and architect, who is known for making couture furniture and lighting with the same artisans tha",
+          "date_iso": "2026-12-24T06:01:00+00:00",
+          "date": "2026-12-24 14:01",
+          "source": "WWD"
+        },
+        {
+          "title": "Celebrity Makeup Artist Hung Vanngo’s Best Red Carpet Beauty Looks Throughout the Years",
+          "link": "https://wwd.com/pop-culture/celebrity-news/best-red-carpet-beauty-hung-vanngo-makeup-artist-1239511156/",
+          "summary": "Named the Red Carpet Makeup Artist of the Year at WWD’s upcoming Style Awards, Vanngo has prepped A-listers from Anne Ha",
+          "date_iso": "2026-12-24T05:01:00+00:00",
+          "date": "2026-12-24 13:01",
+          "source": "WWD"
+        },
+        {
+          "title": "EXCLUSIVE: Saltyface Enters Ulta Beauty Nationwide",
+          "link": "https://wwd.com/beauty-industry-news/skin-care/saltyface-enters-ulta-beauty-nationwide-1239502880/",
+          "summary": "Vancouver-based self-tanning brand Saltyface is set to launch its bestselling Face Set at all Ulta Beauty locations and ",
+          "date_iso": "2026-12-24T05:01:00+00:00",
+          "date": "2026-12-24 13:01",
+          "source": "WWD"
+        },
+        {
+          "title": "The 7 biggest fashion and luxury business stories of 2026",
+          "link": "https://www.glossy.co/fashion/luxury/biggest-fashion-luxury-business-stories-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+          "summary": "Including Saks Global’s bankruptcy, luxury acquisitions and Vinted’s U.S. expansion, 2026 reshaped how fashion brands ma",
+          "date_iso": "2026-12-24T05:00:00+00:00",
+          "date": "2026-12-24 13:00",
+          "source": "Glossy"
+        },
+        {
+          "title": "The year beauty won the mall through white labeling, co-branding and Gen Z-focused third-party curation",
+          "link": "https://www.glossy.co/beauty/the-year-beauty-won-the-mall-through-white-labeling-co-branding-and-gen-z-focused-third-party-curation/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+          "summary": "There was a beauty bumrush to the mall in 2026 that included white labeling at Express and Gap, co-rebranding at Victori",
+          "date_iso": "2026-12-24T05:00:00+00:00",
+          "date": "2026-12-24 13:00",
+          "source": "Glossy"
+        },
+        {
+          "title": "Where to Shop Last-Minute Christmas Gift Cards From Our Favorite Shoe Brands",
+          "link": "https://wwd.com/shop/shop-shoes/digital-gift-cards-shoes-shop-last-minute-presents-online-1239508550/",
+          "summary": "For those who have taken holiday procrastination to new heights, these digital gift cards can arrive as late as Christma",
+          "date_iso": "2026-12-24T02:08:01+00:00",
+          "date": "2026-12-24 10:08",
+          "source": "WWD"
+        },
+        {
+          "title": "Emmy Rossum Gives the Classic Gray Power Suit a More Sculpted Shape in Aflalo in New York",
+          "link": "https://wwd.com/pop-culture/celebrity-news/emmy-rossum-aflalo-gray-power-suit-tailoring-1239511688/",
+          "summary": "Elizabeth Debicki previously stepped out in a nearly identical suit from Yael Aflalo's namesake label in October.",
+          "date_iso": "2026-12-23T22:03:31+00:00",
+          "date": "2026-12-24 06:03",
+          "source": "WWD"
+        },
+        {
+          "title": "Zazie Beetz’s Maternity Shoe Rotation Gets a Sheer Update With Andrea Wazen’s Bow-Trimmed Mules",
+          "link": "https://wwd.com/footwear-news/shoe-trends/zazie-beetz-andrea-wazen-mules-maternity-style-1239511664/",
+          "summary": "The actress has also favored ruby red Herbert Levine mules and lacy Christian Louboutin boots during her pregnancy.",
+          "date_iso": "2026-12-23T21:32:09+00:00",
+          "date": "2026-12-24 05:32",
+          "source": "WWD"
+        }
+      ]
+    },
+    {
+      "key": "ai",
+      "title": "AI 行业",
+      "items": [
+        {
+          "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees disc",
+          "date_iso": "2026-12-24T08:08:03-05:00",
+          "date": "2026-12-24 21:08",
+          "source": "The Verge AI"
+        },
+        {
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was pre",
+          "date_iso": "2026-12-24T05:50:37-05:00",
+          "date": "2026-12-24 18:50",
+          "source": "The Verge AI"
+        },
+        {
+          "title": "海信发布“十年最强影游旗舰”E8T系列，芯、光、屏首次同步升级",
+          "link": "https://www.leiphone.com/category/smarthome/WCsjibeBbCrtLNQi.html",
+          "summary": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会，正式推出 RGB-Mini LED 2027开年力作，“十年最强影游旗舰”海信E8T系列。 此次发布的E8T和E8T Pro同步开启预售，国补后到手价分别为12",
+          "date_iso": "2026-12-24T18:35:00+08:00",
+          "date": "2026-12-24 18:35",
+          "source": "雷锋网"
+        },
+        {
+          "title": "全球安全与密码学顶会论文数量公布，蚂蚁集团位列中国第一，世界第三",
+          "link": "https://www.leiphone.com/category/industrynews/ntFPW5pQgXryJR5Z.html",
+          "summary": "近日，据Silence Laboratories最新公布的全球安全与密码学顶会论文统计数据，2025年至2026年，NTT、谷歌、蚂蚁集团分别以112篇、57篇和55篇录用论文位列全球企业前三。其中，蚂蚁集团排名中国企业第一，超过IBM、微",
+          "date_iso": "2026-12-24T18:07:00+08:00",
+          "date": "2026-12-24 18:07",
+          "source": "雷锋网"
+        },
+        {
+          "title": "对话联想凌拓 CEO 杨旭：AI 时代，存储厂商如何寻找增量？",
+          "link": "https://www.leiphone.com/category/ai/eGcLWY2HisWD7Hnx.html",
+          "summary": "一家大型汽车企业的 CIO，最近向联想凌拓 CEO 杨旭提出了一个看似基础的问题：企业到底有哪些数据？ 这家企业经历过数轮数据基础设施建设，起初是各业务部门分别建设系统，形成一个个数据孤岛，后来又通过统一平台打通数据，随着新业务出现，新的数",
+          "date_iso": "2026-12-24T17:38:00+08:00",
+          "date": "2026-12-24 17:38",
+          "source": "雷锋网"
+        },
+        {
+          "title": "谭蔚泓院士：医学已进入分子时代，AI 要读懂人体自身实现主动健康丨GAIR 2026",
+          "link": "https://www.leiphone.com/category/aihealth/BRWMbq8hiyniQtke.html",
+          "summary": "AI的明天，是做我们今天不能做的事。最难的一件，就是认知人体自身。 作者丨周蕾 编辑丨岑峰 12月18日， 由雷峰网、AI科技评论主办的 「第九届GAIR全球人工智能与机器人大会 」 在深圳正式拉开帷幕。 作为AI产学研投界标杆盛会，GAI",
+          "date_iso": "2026-12-24T16:34:00+08:00",
+          "date": "2026-12-24 16:34",
+          "source": "雷锋网"
+        },
+        {
+          "title": "复盘600篇HF热榜论文：Agent是2026唯一真神？",
+          "link": "https://www.leiphone.com/category/academic/SHV34jkJSpMDONxI.html",
+          "summary": "2026 AI论文年终盘点：Agent一家独大，具身和科学AI在憋大招。 作者丨张岂萍 编辑丨 张 驰 2026年即将结束，AI圈的更新还没停下来。 OpenAI的Skydive实现实时电脑操控，Physical Intelligence的",
+          "date_iso": "2026-12-24T16:29:00+08:00",
+          "date": "2026-12-24 16:29",
+          "source": "雷锋网"
+        },
+        {
+          "title": "独家丨智加科技研发L2级智驾轻卡，可应用城区道路",
+          "link": "https://www.leiphone.com/category/transportation/KjopqtWfDqZCfKAX.html",
+          "summary": "《新智驾PhyAI》独家获悉，智加科技正在研发面向L2级智能驾驶轻卡，可在城区道路行驶。 智加科技成立于2016年，早期主要研发L4级自动驾驶重卡，并与一汽解放等商用车企业开展合作。 随着业务开拓，智加科技将业务延伸至L2级辅助驾驶。202",
+          "date_iso": "2026-12-24T14:43:00+08:00",
+          "date": "2026-12-24 14:43",
+          "source": "雷锋网"
+        },
+        {
+          "title": "AI跑了200亿英里「假路」，为什么「真路」反而更值钱？",
+          "link": "https://www.leiphone.com/category/transportation/Bw2VTfo6q9BhRPBB.html",
+          "summary": "作为全球无人驾驶行业的标杆企业之一，截至2026年6月，Waymo的全无人驾驶行驶里程已达到2.713亿英里，而在虚拟世界，其行驶里程超过200亿英里，是前者74倍。 自动驾驶公司利用虚拟场景扩展驾驶经验，让AI反复经历现实中难以采集的长尾",
+          "date_iso": "2026-12-24T14:34:00+08:00",
+          "date": "2026-12-24 14:34",
+          "source": "雷锋网"
+        },
+        {
+          "title": "世界模型走进具身：训模型、造数据，还是省 Token？ | GAIR 2026",
+          "link": "https://www.leiphone.com/category/ai/QwqyD3b0eQaX2ugO.html",
+          "summary": "世界模型走向机器人，分水岭不在 “能不能说清”，而在 “能不能做到”。 作者丨 卢纪锴 编辑丨 齐铖湧 2026 年 12 月 19 日，在由雷峰网、AI 科技评论主办的第九届 GAIR 全球人工智能与机器人大会上，世界模型论坛安排了一场题",
+          "date_iso": "2026-12-24T14:15:00+08:00",
+          "date": "2026-12-24 14:15",
+          "source": "雷锋网"
+        }
+      ]
+    }
+  ]
+}
