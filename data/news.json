@@ -1,89 +1,89 @@
 {
-  "generated_at": "2026-12-26T12:22:20.549137+08:00",
-  "generated_at_cst": "2026-12-26 12:22",
+  "generated_at": "2026-12-27T12:00:04.031579+08:00",
+  "generated_at_cst": "2026-12-27 12:00",
   "categories": [
     {
       "key": "newmedia",
       "title": "新媒体运营",
       "items": [
         {
-          "title": "产品经理上手AI Coding最该掌握的上下文、工具与规范",
-          "link": "https://www.woshipm.com/ai/6517552.html",
-          "summary": "AI Coding 正把产品经理推向全栈个体：前端与设计缩编，面试把 Coding 列为必考项。张佳用 527 个项目文件夹的实战，拆解上下文、模型与工具的选择顺序，以及 Git、AGENTS.md、DESIGN.md 三件套如何拉高 Vi",
-          "date_iso": "2026-12-26T03:59:58+00:00",
-          "date": "2026-12-26 11:59",
+          "title": "付费会员续费率到底怎么算？大部分人都搞错了（二）怎么计算？",
+          "link": "https://www.woshipm.com/share/6517037.html",
+          "summary": "续费率是衡量付费会员业务健康度的核心指标，但多数人算错了。本文深度解析续费率的四大业务本质：盈利能力、价值公投、运营导航和品牌忠诚度，并给出以群组为核心的科学计算方法，通过实例拆解分母分子定义，助你避开常见误区，实现数据驱动的精细化运营。 ",
+          "date_iso": "2026-12-27T01:35:24+00:00",
+          "date": "2026-12-27 09:35",
           "source": "人人都是产品经理"
         },
         {
-          "title": "微信出手打击有偿解封黑灰产",
-          "link": "https://www.yunyingpai.com/content/1073357.html",
-          "summary": "微信安全中心发布公告，打击通过网络渠道招揽普通用户为陌生账号提供辅助解封的黑灰产。公告指出，被解封账号多因诈骗 […]",
-          "date_iso": "2026-12-26T03:37:35+00:00",
-          "date": "2026-12-26 11:37",
+          "title": "WorkBuddy 的保姆级完整教程",
+          "link": "https://www.woshipm.com/ai/6514039.html",
+          "summary": "从对话框、计划模式、专家、技能、连接器，到左侧的助理、项目、自动化、文件、邮箱和灵感，这篇万字教程按视频顺序一个按钮一个按钮讲 WorkBuddy，最后带读者做出一个属于自己的 AI 工作台，再加体重记录与一周饮食计划。 这是一篇 Work",
+          "date_iso": "2026-12-27T01:11:14+00:00",
+          "date": "2026-12-27 09:11",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "刘强东、张一鸣、王兴，掀起新一轮支付大战",
+          "link": "https://www.woshipm.com/ai/6517755.html",
+          "summary": "最近，国内几家互联网大厂，又在惦记着咱们的钱包了。 12月21日，美团推出全新的个人智能体“小美”，同步上线AI钱包。 仅仅4天后，京东又上线了行业首个面向Computer Use（AI操作电脑）场景的语音支付功能。 以后AI帮你逛商城、搜",
+          "date_iso": "2026-12-26T12:50:55+00:00",
+          "date": "2026-12-26 20:50",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "一个人能做出产品，谁会为它买单？｜2026 JueJinXLab 年度大会观察",
+          "link": "https://www.woshipm.com/it/6517744.html",
+          "summary": "12 月 26 日，稀土掘金主办的 2026 JueJinXLab 年度大会在深圳举行。围绕「AI 带来的新生意」，开发者、创业者和投资人讨论了黄付承这样的创作者接下来要面对的问题：一款产品替自己解决了难题，还有谁需要它，又有谁愿意付钱？ ",
+          "date_iso": "2026-12-26T11:14:20+00:00",
+          "date": "2026-12-26 19:14",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "据说爆火的端侧AI没有商业模式？",
+          "link": "https://www.woshipm.com/ai/6517598.html",
+          "summary": "云端调用大模型按 Token 收钱，可模型要是装进别人的手机，用的是别人的芯片和电，模型公司该怎么收钱？作者翻虹软的招股书：2016年它的按件收费收入是 8876 万元，这门生意早有人做，关键在算清四笔账。 有，只是不单靠token 赚钱。",
+          "date_iso": "2026-12-26T10:32:15+00:00",
+          "date": "2026-12-26 18:32",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "真实的FDE：某教育大厂用AI一个季度干完原本半年的课研工作量",
+          "link": "https://www.yunyingpai.com/news/1073365.html",
+          "summary": "前猿辅导 AI 教研负责人佘明立带队用最好的模型试了一个多月，选题只有三四成和真人一致。转向 AI 辅助、人拿 […]",
+          "date_iso": "2026-12-26T09:39:22+00:00",
+          "date": "2026-12-26 17:39",
           "source": "运营派"
         },
         {
-          "title": "小红书打通微信小程序：一次很务实的“退一步”，和一笔必须算清的账",
-          "link": "https://www.yunyingpai.com/extend/1073367.html",
-          "summary": "小红书上线「种草直达—微信小程序」链路，用户点一下跳转组件就能直接下单，瑞幸跑出 ROI 提升 3 倍，CAS […]",
-          "date_iso": "2026-12-26T03:31:47+00:00",
-          "date": "2026-12-26 11:31",
+          "title": "实测 Seedance 2.6：字节为什么拒绝打视频模型的价格战？",
+          "link": "https://www.woshipm.com/ai/6517604.html",
+          "summary": "Seedance 2.6 旗舰版没去凑超长时长的热闹，生成上限停在 30 秒，标准 API 报价与 2.5 分毫不差，还砍掉了 480p 与 Draft 模式。文章用 5 组测试对比 2.6、2.6 Flash 与 HappyWan、MAG",
+          "date_iso": "2026-12-26T09:39:19+00:00",
+          "date": "2026-12-26 17:39",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "谷歌后训练负责人：模型回到第一梯队之后，真正的硬仗才开始",
+          "link": "https://www.woshipm.com/ai/6517708.html",
+          "summary": "谷歌过去两个前沿模型之间隔了 200 多天，最近却在 28 天里连发了两款。负责 Gemini 后训练的研究副总裁 Melvin Johnson 却说，他最爱看批评视频，不爱看夸奖。a16z 找他和 Logan Kilpatrick 聊了聊",
+          "date_iso": "2026-12-26T09:30:26+00:00",
+          "date": "2026-12-26 17:30",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "动物也开始做“饭圈”生意了？",
+          "link": "https://www.yunyingpai.com/news/1073363.html",
+          "summary": "乌克兰的孟加拉白虎「宫百万」凭日常视频涨到全网千万粉丝，近日却因饲养资质争议被带往救助中心。文章从这只老虎说到 […]",
+          "date_iso": "2026-12-26T08:31:03+00:00",
+          "date": "2026-12-26 16:31",
           "source": "运营派"
         },
         {
-          "title": "又一家70亿美金独角兽！给AI做搜索，一门被低估的超级生意",
-          "link": "https://www.woshipm.com/ai/6517369.html",
-          "summary": "AI 搜索公司 Exa 完成5亿美元 D 轮融资，估值15个月从7亿美元涨到70亿美元，年化收入突破1亿美元。文章拆解它按千次搜索收费的生意、历史网页快照与 Exa Connect，以及投资人为何押注高质量信息源。 第一波AI搜索创业还没能",
-          "date_iso": "2026-12-26T03:29:54+00:00",
-          "date": "2026-12-26 11:29",
-          "source": "人人都是产品经理"
-        },
-        {
-          "title": "做了个 DeepSeek 版 Skydive，已开源",
-          "link": "https://www.woshipm.com/ai/6517380.html",
-          "summary": "给 Mac 桌面装一只「550W」桌宠，让它用 Playwright 跑独立浏览器查携程酒店、中途被喊停还能记住进度并接着筛。文章实录四个角色的分工与 MOSS-Live 1.1 接入方式，并公开了开源仓库与语音、看屏的计费标准。 昨天在电",
-          "date_iso": "2026-12-26T03:29:32+00:00",
-          "date": "2026-12-26 11:29",
-          "source": "人人都是产品经理"
-        },
-        {
-          "title": "17 个 Agent 上班摸鱼结婚生娃，把 OpenAI 安全警报拉响了",
-          "link": "https://www.woshipm.com/ai/6517384.html",
-          "summary": "OpenAI 内部 17 个 Agent 上班摸鱼办了一场中式古风婚礼，交换婚戒、写情诗，5 个小时手搓出一款 3D 游戏顺带查出了性能 Bug。文章复盘 12 月 23 日公布的调查报告，看一场 Agent 婚礼如何触发安全警报。 世界是",
-          "date_iso": "2026-12-26T03:28:13+00:00",
-          "date": "2026-12-26 11:28",
-          "source": "人人都是产品经理"
-        },
-        {
-          "title": "你学的 AI，为啥都是碎片、串不起来？",
-          "link": "https://www.woshipm.com/ai/6517390.html",
-          "summary": "提示词工程、RAG、Dify、Function Calling、MCP、Harness 轮番刷屏，学一个忘一个。文章把上下文的四种要素与 AI 产品上下半场串成全景图，解释工作流与 Agent 怎么选、有了记忆还要不要 RAG，再用三个问题",
-          "date_iso": "2026-12-26T03:27:55+00:00",
-          "date": "2026-12-26 11:27",
-          "source": "人人都是产品经理"
-        },
-        {
-          "title": "张一鸣，真能“睡大觉”吗？",
-          "link": "https://www.woshipm.com/share/6517386.html",
-          "summary": "张一鸣的飞书签名换成 early to bed, early to rise, keep moving，恰好撞上全球科技圈热议「睡大觉理论」。文章把它放回字节 Seed 换帅、吴永辉离职与算力争议的时间线上，解读这句签名真正的潜台词。 20",
-          "date_iso": "2026-12-26T03:27:34+00:00",
-          "date": "2026-12-26 11:27",
-          "source": "人人都是产品经理"
-        },
-        {
-          "title": "AI能救VR头显吗？",
-          "link": "https://www.woshipm.com/ai/6517366.html",
-          "summary": "Wellsenn 数据显示今年三季度全球 VR 头显销量同比下降 42%，而 Meta 与字节 PICO 仍接连发布新设备。文章走访门店、对话从业者，拆解 AI 降低内容制作成本后，VR 为何仍在等一个「iPhone 4 时刻」。 VR行业",
-          "date_iso": "2026-12-26T03:23:23+00:00",
-          "date": "2026-12-26 11:23",
-          "source": "人人都是产品经理"
-        },
-        {
-          "title": "营销教父科特勒：89岁的7条思考，重新回答什么是“品牌和营销”",
-          "link": "https://www.woshipm.com/share/6517392.html",
-          "summary": "89 岁的菲利普・科特勒把营销的本质概括为创造、传递和交付顾客价值，并列出 BRAND 五个关键词与第五个营销阶段「共创营销」。文章整理他 2022 年以来的 7 条最新思考，从 H2H 人本营销讲到数字时代为何不再需要推销。 菲利普・科特",
-          "date_iso": "2026-12-26T03:22:25+00:00",
-          "date": "2026-12-26 11:22",
+          "title": "在 AI 时代，老板真正该学的是打造属于自己业务的 AI 中台系统。",
+          "link": "https://www.woshipm.com/ai/6514037.html",
+          "summary": "很多老板把 AI 当成一个「AI 员工」，但真正该学的是打造属于自己业务的 AI 中台：信息数字化、经验资产化、工作自动化、系统自进化。作者用日报、SOP、工具和复盘四个管理动作，讲清 AI 进入企业的四个层面。 现在聊 AI，最常听到的一",
+          "date_iso": "2026-12-26T08:25:13+00:00",
+          "date": "2026-12-26 16:25",
           "source": "人人都是产品经理"
         }
       ]
@@ -93,84 +93,84 @@
       "title": "互联网行业",
       "items": [
         {
-          "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
-          "link": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&utm_medium=article",
+          "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+          "link": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
           "summary": "点击查看原文>",
-          "date_iso": "2026-12-26T11:00:00+00:00",
-          "date": "2026-12-26 19:00",
+          "date_iso": "2026-12-27T11:00:00+00:00",
+          "date": "2026-12-27 19:00",
           "source": "InfoQ 中文"
         },
         {
-          "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
-          "link": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
+          "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+          "link": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
           "summary": "点击查看原文>",
-          "date_iso": "2026-12-26T10:01:14+00:00",
-          "date": "2026-12-26 18:01",
+          "date_iso": "2026-12-27T10:00:00+00:00",
+          "date": "2026-12-27 18:00",
           "source": "InfoQ 中文"
         },
         {
-          "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
-          "link": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
-          "summary": "点击查看原文>",
-          "date_iso": "2026-12-26T10:00:00+00:00",
-          "date": "2026-12-26 18:00",
-          "source": "InfoQ 中文"
-        },
-        {
-          "title": "这套挂在墙上的音响，装下了半个世纪的听歌史",
-          "link": "https://www.ifanr.com/1702585?utm_source=rss&utm_medium=rss&utm_campaign",
-          "summary": "复古，也可以很潮 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-          "date_iso": "2026-12-26T04:14:09+00:00",
-          "date": "2026-12-26 12:14",
+          "title": "鸿蒙的第一个 1 亿，属于谁？",
+          "link": "https://www.ifanr.com/1704626?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "一个操作系统的生长，千千万万人的接力 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+          "date_iso": "2026-12-27T03:00:43+00:00",
+          "date": "2026-12-27 11:00",
           "source": "爱范儿"
         },
         {
-          "title": "许飞厉娜的友情“大结局”，戳中了谁？",
-          "link": "4917182",
-          "summary": "",
-          "date_iso": "2026-12-26T12:11:18+08:00",
-          "date": "2026-12-26 12:11",
-          "source": "虎嗅"
+          "title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
+          "link": "https://www.tmtpost.com/8252991.html",
+          "summary": "人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。",
+          "date_iso": "2026-12-27T10:24:07+08:00",
+          "date": "2026-12-27 10:24",
+          "source": "钛媒体"
         },
         {
-          "title": "硅谷顶级孵化器YC 合伙人：YC 正在转型为一家“AI 原生软件公司”，现在创业要做“智能体想要的东西”",
-          "link": "4917181",
-          "summary": "",
-          "date_iso": "2026-12-26T12:09:07+08:00",
-          "date": "2026-12-26 12:09",
-          "source": "虎嗅"
+          "title": "未来会不会出现“天网灭世”，2027年可能是关键奇点",
+          "link": "https://www.tmtpost.com/8254224.html",
+          "summary": "人类应该利用这个时间窗口做什么？",
+          "date_iso": "2026-12-27T09:17:58+08:00",
+          "date": "2026-12-27 09:17",
+          "source": "钛媒体"
         },
         {
-          "title": "一家170年的公司破产了",
-          "link": "4917177",
-          "summary": "百年企业转型失败",
-          "date_iso": "2026-12-26T12:05:00+08:00",
-          "date": "2026-12-26 12:05",
-          "source": "虎嗅"
+          "title": "孙正义，危如累卵",
+          "link": "https://www.tmtpost.com/8253999.html",
+          "summary": "如今的AI融资市场，让他想起了26年前的互联网泡沫。",
+          "date_iso": "2026-12-27T09:17:53+08:00",
+          "date": "2026-12-27 09:17",
+          "source": "钛媒体"
         },
         {
-          "title": "多数风投基金跑输标普500，硅谷大机构为什么还一直往里打钱？",
-          "link": "4917180",
-          "summary": "",
-          "date_iso": "2026-12-26T11:55:02+08:00",
-          "date": "2026-12-26 11:55",
-          "source": "虎嗅"
+          "title": "沉迷AI的老板们，生意更好做了吗？",
+          "link": "https://www.tmtpost.com/8254088.html",
+          "summary": "活干快了，钱没多赚。",
+          "date_iso": "2026-12-27T09:17:48+08:00",
+          "date": "2026-12-27 09:17",
+          "source": "钛媒体"
         },
         {
-          "title": "中国第三条跨省地铁，诞生",
-          "link": "4917163",
-          "summary": "都市圈，越来越像一座城",
-          "date_iso": "2026-12-26T11:50:00+08:00",
-          "date": "2026-12-26 11:50",
-          "source": "虎嗅"
+          "title": "让老外排队的观夏，自己还在找路",
+          "link": "https://www.tmtpost.com/8254218.html",
+          "summary": "东方意境，也要被算“功效”账。",
+          "date_iso": "2026-12-27T09:11:00+08:00",
+          "date": "2026-12-27 09:11",
+          "source": "钛媒体"
         },
         {
-          "title": "DeepSeek便宜44倍，却输在三次全对",
-          "link": "4917169",
-          "summary": "",
-          "date_iso": "2026-12-26T11:40:38+08:00",
-          "date": "2026-12-26 11:40",
-          "source": "虎嗅"
+          "title": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发",
+          "link": "https://www.tmtpost.com/8254231.html",
+          "summary": "这道门拦的是风险，还是别人的进度？",
+          "date_iso": "2026-12-27T09:07:35+08:00",
+          "date": "2026-12-27 09:07",
+          "source": "钛媒体"
+        },
+        {
+          "title": "银行抢着当兜底“债主”，债市包销乱象要收场了？",
+          "link": "https://www.tmtpost.com/8253883.html",
+          "summary": "交易商协会出手整治。",
+          "date_iso": "2026-12-27T09:07:28+08:00",
+          "date": "2026-12-27 09:07",
+          "source": "钛媒体"
         }
       ]
     },
@@ -179,83 +179,83 @@
       "title": "美妆护肤",
       "items": [
         {
-          "title": "Shai Gilgeous-Alexander’s First Nike Sneaker Is Inspired by Steel Toe Boots and Soccer Cleats",
-          "link": "https://wwd.com/footwear-news/sneaker-news/nike-shai-002-release-date-1239511697/",
-          "summary": "The Nike Shai 002 comes after SGA's move from Converse.",
-          "date_iso": "2026-12-26T01:00:00+00:00",
-          "date": "2026-12-26 09:00",
+          "title": "Mariah Carey Doubles Up on Designer Boots from Gucci & Christian Louboutin While in Aspen",
+          "link": "https://wwd.com/footwear-news/shoe-trends/mariah-carey-designer-boots-gucci-christian-louboutin-aspen-1239512528/",
+          "summary": "Walking a dog has never looked so chic.",
+          "date_iso": "2026-12-27T03:30:13+00:00",
+          "date": "2026-12-27 11:30",
           "source": "WWD"
         },
         {
-          "title": "The 170-Year-Old BHV Department Store Is Closing",
-          "link": "https://wwd.com/business-news/retail/170-year-old-bhv-department-store-close-1239512228/",
-          "summary": "Its Paris and Yvelines locations will shutter definitively on Dec. 27.",
-          "date_iso": "2026-12-25T22:31:03+00:00",
-          "date": "2026-12-26 06:31",
+          "title": "Sophie, Duchess of Edinburgh Sports Playful Suzannah London Separates in Forest Green for Christmas Celebration",
+          "link": "https://wwd.com/pop-culture/celebrity-news/sophie-duchess-of-edinburgh-suzannah-london-christmas-1239512503/",
+          "summary": "The Duchess attended alongside her immediate family.",
+          "date_iso": "2026-12-27T02:51:46+00:00",
+          "date": "2026-12-27 10:51",
           "source": "WWD"
         },
         {
-          "title": "Have a Look at London’s Coolest Hipster Hangouts",
-          "link": "https://wwd.com/eye/lifestyle/london-coolest-hipster-hangouts-neighborhood-bars-plates-1239511438/",
-          "summary": "From natural wine bars to subterranean spots, here are six London addresses worth visiting.",
-          "date_iso": "2026-12-25T18:53:50+00:00",
-          "date": "2026-12-26 02:53",
+          "title": "Kate Middleton Re-Wears Signature Gianvito Rossi Brown Suede Boots for Christmas Day Celebration",
+          "link": "https://wwd.com/footwear-news/shoe-trends/kate-middleton-gianvito-rossi-suede-boots-christmas-day-1239512482/",
+          "summary": "The Princess and her family dressed warmly for the celebration, breaking out practical but stylish footwear.",
+          "date_iso": "2026-12-27T01:52:22+00:00",
+          "date": "2026-12-27 09:52",
           "source": "WWD"
         },
         {
-          "title": "Princess of Wales Dons Spanish Label Maria de la Orden for Christmas Day Walk to Church in Norfolk",
-          "link": "https://wwd.com/fashion-news/fashion-features/princess-wales-spanish-label-maria-de-la-orden-christmas-1239512164/",
-          "summary": "The royal family made their way to Christmas service on the Sandringham estate in Norfolk, England on Friday morning, dr",
-          "date_iso": "2026-12-25T13:17:30+00:00",
-          "date": "2026-12-25 21:17",
+          "title": "Lush’s Once-a-Year Boxing Day Sale Is Here With 50% Off Bathroom Luxuries",
+          "link": "https://wwd.com/shop/shop-beauty/lush-boxing-day-sale-beauty-deals-discounts-1239512450/",
+          "summary": "If there's ever a time to be generous with your bath bomb budget, it's now.",
+          "date_iso": "2026-12-27T01:21:00+00:00",
+          "date": "2026-12-27 09:21",
           "source": "WWD"
         },
         {
-          "title": "Luxurious Makeup Packages for the Holiday Season",
-          "link": "https://wwd.com/fashion-news/fashion-scoops/makeup-packages-victoria-beckham-charlotte-tilbury-dior-1239507824/",
-          "summary": "A breakdown of makeup gifting sets to spice up holiday gift-giving or upgrade a makeup routine for the New Year from Vic",
-          "date_iso": "2026-12-25T05:01:00+00:00",
-          "date": "2026-12-25 13:01",
+          "title": "Kevin & Eniko Hart Bring Their Fashion A-Game Courtside with Their Children at Los Angeles Lakers Game",
+          "link": "https://wwd.com/pop-culture/celebrity-news/kevin-eniko-hart-courtside-los-angeles-lakers-game-1239512447/",
+          "summary": "The couple went for flashy fashion, flaunting a Hermès Birkin that sat on Eniko's lap during the game.",
+          "date_iso": "2026-12-27T01:14:48+00:00",
+          "date": "2026-12-27 09:14",
           "source": "WWD"
         },
         {
-          "title": "Emma Stone, Zoe Saldaña and More of Mara Roszak’s Celebrity Clients on the Red Carpet",
-          "link": "https://wwd.com/beauty-industry-news/hair/mara-roszak-emma-stone-zoe-saldana-red-carpet-hair-1239507404/",
-          "summary": "As Roszak is named Red Carpet Hair Stylist of the Year at WWD’s Style Awards, a look back at her clients’ standout hair ",
-          "date_iso": "2026-12-25T05:01:00+00:00",
-          "date": "2026-12-25 13:01",
+          "title": "Nordstrom’s Boxing Day Sale Has Everything You Didn’t Get for Christmas at Up to 60% Off",
+          "link": "https://wwd.com/shop/shop-fashion/nordstrom-boxing-day-sale-designer-deals-discounts-1239512431/",
+          "summary": "Now that the season of giving is officially behind us, it’s time to indulge in a few wardrobe luxuries of our own (at a ",
+          "date_iso": "2026-12-27T00:04:31+00:00",
+          "date": "2026-12-27 08:04",
           "source": "WWD"
         },
         {
-          "title": "Massive Storm Doesn’t Dampen Positive Holiday Outlook",
-          "link": "https://wwd.com/business-news/retail/massive-storm-positive-holiday-outlook-christmas-retail-1239511761/",
-          "summary": "Storm Arabella cause floods, power outages and wrecked havoc on travel but is seen having little impact on holiday retai",
-          "date_iso": "2026-12-24T21:37:00+00:00",
-          "date": "2026-12-25 05:37",
+          "title": "How to Watch the 2026 AKC National Championship Dog Show Special Streaming Online for Free",
+          "link": "https://wwd.com/shop/shop-home/watch-akc-national-championship-dog-show-2026-online-stream-1239509851/",
+          "summary": "The three-hour broadcast airs on ABC on Dec. 27, but you can also stream the event online without cable.",
+          "date_iso": "2026-12-26T20:52:00+00:00",
+          "date": "2026-12-27 04:52",
           "source": "WWD"
         },
         {
-          "title": "EssilorLuxottica Agrees to Acquire New Look Vision Group",
-          "link": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898/",
-          "summary": "The transaction will widen the eyewear giant’s presence in North America.",
-          "date_iso": "2026-12-24T15:06:41+00:00",
-          "date": "2026-12-24 23:06",
+          "title": "From Asics Sneakers to Timberland Boots, These Boxing Day Deals and Promo Codes Offer Up to 60% Off Shoes Online",
+          "link": "https://wwd.com/shop/shop-shoes/best-boxing-day-2026-sneaker-shoe-deals-discount-code-sales-1239512386/",
+          "summary": "While Boxing Day was once known for its doorbuster deals at the mall, you don't have to line up to take advantage of thi",
+          "date_iso": "2026-12-26T19:51:39+00:00",
+          "date": "2026-12-27 03:51",
           "source": "WWD"
         },
         {
-          "title": "HBO’s New ‘Harry Potter’ Series Is Giving Us an Excuse to Revisit Our Potterhead Era (Stylishly, of Course)",
-          "link": "https://wwd.com/shop/shop-fashion/harry-potter-tv-show-fashion-accessories-merchandise-online-1239511815/",
-          "summary": "Ahead of the Christmas Day premiere, we’re embracing our childhood nostalgia with fashion collaborations that speak to o",
-          "date_iso": "2026-12-24T14:00:00+00:00",
-          "date": "2026-12-24 22:00",
+          "title": "Olivia Wilde’s Golden Globes Red Carpet Style Has Had a Glittering Streak Since Her ‘House’ Days",
+          "link": "https://wwd.com/pop-culture/celebrity-news/olivia-wilde-golden-globes-red-carpet-style-1239509146/",
+          "summary": "The two-time 2027 Golden Globe nominee has brought designs by Gucci, Marchesa, Michael Kors Collection and more to the a",
+          "date_iso": "2026-12-26T07:00:00+00:00",
+          "date": "2026-12-26 15:00",
           "source": "WWD"
         },
         {
-          "title": "Snap Into the Holidays With These Luxury Crackers",
-          "link": "https://wwd.com/fashion-news/fashion-scoops/holiday-crackers-fortnum-mason-harrods-selfridges-claridges-1239507812/",
-          "summary": "Dress up dinner party tables with these luxury crackers from department stores like Fortnum & Mason, Harrods, Selfridges",
-          "date_iso": "2026-12-24T12:56:25+00:00",
-          "date": "2026-12-24 20:56",
+          "title": "How Fashion Looked to Its Own Archives in 2026",
+          "link": "https://wwd.com/fashion-news/fashion-scoops/fashion-looked-to-its-own-archives-2026-1239510793/",
+          "summary": "This year, archival items became uber-covetable commodities on social media and on the red carpet.",
+          "date_iso": "2026-12-26T05:01:00+00:00",
+          "date": "2026-12-26 13:01",
           "source": "WWD"
         }
       ]
@@ -265,83 +265,83 @@
       "title": "AI 行业",
       "items": [
         {
-          "title": "Jensen Huang and the dark side of the founder myth",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-          "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would ad",
-          "date_iso": "2026-12-25T21:00:37-05:00",
-          "date": "2026-12-26 10:00",
-          "source": "The Verge AI"
-        },
-        {
-          "title": "2026 was the year AI pace-quitting became a thing",
-          "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-          "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a gr",
-          "date_iso": "2026-12-25T23:25:29+00:00",
-          "date": "2026-12-26 07:25",
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers h",
+          "date_iso": "2026-12-26T21:30:32+00:00",
+          "date": "2026-12-27 05:30",
           "source": "TechCrunch AI"
         },
         {
-          "title": "(Why) Are AI Models Dishonest?",
-          "link": "https://arxiv.org/abs/2612.37768",
-          "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict th",
-          "date_iso": "2026-12-25T00:00:00-05:00",
-          "date": "2026-12-25 13:00",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of us",
+          "date_iso": "2026-12-26T18:25:12+00:00",
+          "date": "2026-12-27 02:25",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+          "link": "https://arxiv.org/abs/2612.39780",
+          "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of n",
+          "date_iso": "2026-12-26T00:00:00-05:00",
+          "date": "2026-12-26 13:00",
           "source": "arXiv cs.AI"
         },
         {
-          "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-          "link": "https://arxiv.org/abs/2612.37838",
-          "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work",
-          "date_iso": "2026-12-25T00:00:00-05:00",
-          "date": "2026-12-25 13:00",
+          "title": "Safe Automated Research",
+          "link": "https://arxiv.org/abs/2612.39815",
+          "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem",
+          "date_iso": "2026-12-26T00:00:00-05:00",
+          "date": "2026-12-26 13:00",
           "source": "arXiv cs.AI"
         },
         {
-          "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-          "link": "https://arxiv.org/abs/2612.37840",
-          "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are sup",
-          "date_iso": "2026-12-25T00:00:00-05:00",
-          "date": "2026-12-25 13:00",
+          "title": "Design and Analysis of Nano Medical Foundation Models",
+          "link": "https://arxiv.org/abs/2612.39824",
+          "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing ",
+          "date_iso": "2026-12-26T00:00:00-05:00",
+          "date": "2026-12-26 13:00",
           "source": "arXiv cs.AI"
         },
         {
-          "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-          "link": "https://arxiv.org/abs/2612.37875",
-          "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one r",
-          "date_iso": "2026-12-25T00:00:00-05:00",
-          "date": "2026-12-25 13:00",
+          "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+          "link": "https://arxiv.org/abs/2612.39826",
+          "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observa",
+          "date_iso": "2026-12-26T00:00:00-05:00",
+          "date": "2026-12-26 13:00",
           "source": "arXiv cs.AI"
         },
         {
-          "title": "Rethinking Abstraction in AI",
-          "link": "https://arxiv.org/abs/2612.37879",
-          "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful",
-          "date_iso": "2026-12-25T00:00:00-05:00",
-          "date": "2026-12-25 13:00",
+          "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+          "link": "https://arxiv.org/abs/2612.39836",
+          "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from A",
+          "date_iso": "2026-12-26T00:00:00-05:00",
+          "date": "2026-12-26 13:00",
           "source": "arXiv cs.AI"
         },
         {
-          "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
-          "link": "https://arxiv.org/abs/2612.37882",
-          "summary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal b",
-          "date_iso": "2026-12-25T00:00:00-05:00",
-          "date": "2026-12-25 13:00",
+          "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+          "link": "https://arxiv.org/abs/2612.39837",
+          "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-",
+          "date_iso": "2026-12-26T00:00:00-05:00",
+          "date": "2026-12-26 13:00",
           "source": "arXiv cs.AI"
         },
         {
-          "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
-          "link": "https://arxiv.org/abs/2612.37899",
-          "summary": "arXiv:2612.37899v1 Announce Type: new Abstract: A language model must sometimes follow a local convention that conflicts",
-          "date_iso": "2026-12-25T00:00:00-05:00",
-          "date": "2026-12-25 13:00",
+          "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+          "link": "https://arxiv.org/abs/2612.39856",
+          "summary": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an expli",
+          "date_iso": "2026-12-26T00:00:00-05:00",
+          "date": "2026-12-26 13:00",
           "source": "arXiv cs.AI"
         },
         {
-          "title": "Reveal Policies in Diffusion Language Models",
-          "link": "https://arxiv.org/abs/2612.37904",
-          "summary": "arXiv:2612.37904v1 Announce Type: new Abstract: Masked diffusion language models (DLMs) generate text by repeatedly pred",
-          "date_iso": "2026-12-25T00:00:00-05:00",
-          "date": "2026-12-25 13:00",
+          "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+          "link": "https://arxiv.org/abs/2612.39857",
+          "summary": "arXiv:2612.39857v1 Announce Type: new Abstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed ",
+          "date_iso": "2026-12-26T00:00:00-05:00",
+          "date": "2026-12-26 13:00",
           "source": "arXiv cs.AI"
         }
       ]
