@@ -1,89 +1,89 @@
 {
-  "generated_at": "2026-12-29T13:43:40.692072+08:00",
-  "generated_at_cst": "2026-12-29 13:43",
+  "generated_at": "2026-12-30T12:44:21.839288+08:00",
+  "generated_at_cst": "2026-12-30 12:44",
   "categories": [
     {
       "key": "newmedia",
       "title": "新媒体运营",
       "items": [
         {
-          "title": "OpenAI让iPhone用户造App，苹果审核员要头大了",
-          "link": "https://www.yunyingpai.com/news/1073474.html",
-          "summary": "OpenAI为Codex Cloud加上iOS应用实时交互预览，用户在iPhone上用自然语言描述需求，就能边 […]",
-          "date_iso": "2026-12-29T05:39:31+00:00",
-          "date": "2026-12-29 13:39",
+          "title": "这一年，AI办公里的钱、人和时间",
+          "link": "https://www.yunyingpai.com/news/1073566.html",
+          "summary": "年初，OpenClaw掀起一轮“养龙虾”热潮，让“AI替我干活”进入大众视野，也揭开了AI办公竞赛的序幕。3月 […]",
+          "date_iso": "2026-12-30T04:32:15+00:00",
+          "date": "2026-12-30 12:32",
           "source": "运营派"
         },
         {
-          "title": "端侧AI的 9 种收费模式",
-          "link": "https://www.yunyingpai.com/news/1073472.html",
-          "summary": "一款端侧AI模型能怎么收钱？以Silentium等公司为例，文章拆出开发费、授权费、升级费、技术服务费，以及订 […]",
-          "date_iso": "2026-12-29T04:29:30+00:00",
-          "date": "2026-12-29 12:29",
+          "title": "AI蓝领火了！36家公司干出5家独角兽，老师傅的饭碗也不稳了",
+          "link": "https://www.woshipm.com/ai/6519193.html",
+          "summary": "其中，估值超过10亿美元的独角兽就有5家。比如，做AI焊接机器人的Path Robotics，估值已达24.5亿美元，利用AI诊断工业设备故障、指导工人维修的Tractian，估值也达到了14亿美元。 过去几年，关于AI冲击就业的讨论，基本",
+          "date_iso": "2026-12-30T03:56:22+00:00",
+          "date": "2026-12-30 11:56",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "字节最怕的事发生了：AI开始替用户绕开推荐算法",
+          "link": "https://www.yunyingpai.com/experience/1073564.html",
+          "summary": "记者里斯·罗杰斯（Reece Rogers）给自己做了个没有算法推荐的YouTube首页。罗杰斯花了一个下午， […]",
+          "date_iso": "2026-12-30T03:50:14+00:00",
+          "date": "2026-12-30 11:50",
           "source": "运营派"
         },
         {
-          "title": "有人把初高中人教版课本做成了可操作的3D活页，甚至能走进清明上河图",
-          "link": "https://www.woshipm.com/ai/6518849.html",
-          "summary": "开源项目 Livebook 把人教版教材做成浏览器里可动手操作的 3D 活页，覆盖 5 大学科、33 册、300+ 互动内容，还能走进清明上河图，也支持导入本地 PDF 对照学习。 为什么课本需要“活”起来 中学课本里总有些难懂的知识点。 ",
-          "date_iso": "2026-12-29T03:54:53+00:00",
-          "date": "2026-12-29 11:54",
+          "title": "AI 能把名画修复到什么程度？三幅画实测 Uncraq",
+          "link": "https://www.woshipm.com/ai/6519271.html",
+          "summary": "AI 修图工具 Uncraq 能一键淡化名画裂纹，但它在抹去裂纹的同时，也可能擦掉达·芬奇留下的细微笔触。本文通过像素级对比，揭示 AI 修复的边界与取舍：纱边留住了，上眼皮的黑点却消失了。当技术介入艺术，我们该如何定义“修复”的成败？ U",
+          "date_iso": "2026-12-30T03:39:29+00:00",
+          "date": "2026-12-30 11:39",
           "source": "人人都是产品经理"
         },
         {
-          "title": "我把团队 API 全迁进了「大模型交易所」",
-          "link": "https://www.woshipm.com/ai/6518851.html",
-          "summary": "百度发布「词元所」，把 Token 做成可验真、能挂牌砍价的交易市场。作者把团队 API 全迁过去，拆解需求市场里 100 亿 Token 挂牌砍到 2.8 折的案例，以及算力透明化之后竞争靠什么。 上个月我去了趟北京百度大会，专程提早去占",
-          "date_iso": "2026-12-29T03:52:37+00:00",
-          "date": "2026-12-29 11:52",
-          "source": "人人都是产品经理"
-        },
-        {
-          "title": "23家出海厂商，「刷新」美国总榜",
-          "link": "https://www.yunyingpai.com/news/1073480.html",
-          "summary": "圣诞节后美国总榜重新洗牌，3D打印机、智能穿戴、智能照明等硬件的配套App集体上位。今年观察范围扩大到美区iO […]",
-          "date_iso": "2026-12-29T03:49:36+00:00",
-          "date": "2026-12-29 11:49",
+          "title": "2027了，AI购物的风吹到了哪里？",
+          "link": "https://www.yunyingpai.com/market/1073554.html",
+          "summary": "据线上支付平台Stripe 统计，2026 年黑五至“网络星期一”，通过其 Link 钱包完成的智能体订单金额 […]",
+          "date_iso": "2026-12-30T03:34:35+00:00",
+          "date": "2026-12-30 11:34",
           "source": "运营派"
         },
         {
-          "title": "打造成功品牌的7个步骤",
-          "link": "https://www.woshipm.com/share/6518403.html",
-          "summary": "同样的产品，售价却能相差10倍，差距就在品牌。品牌不是logo，而是用户心中的确定感。本文拆解品牌建设的7个步骤：从定义使命、聚焦受众，到战略一致性、形象设计、触点打通、保持一致性，最终构建忠诚社群。每一步都配有Patagonia、lulu",
-          "date_iso": "2026-12-29T03:35:55+00:00",
-          "date": "2026-12-29 11:35",
+          "title": "普通人怎么用 AI 接住元旦春节大流量？我的 0 成本「新年画坊」3 天上线全复盘",
+          "link": "https://www.woshipm.com/ai/6519390.html",
+          "summary": "我用 AI 花了 3 天，从 0 到 1 上线并打磨出了一款纯国风节庆出片小程序： 《星羽猫新年画坊》 。很多想用 AI 做副业的朋友，一上来就容易钻进一个死胡同：觉得“做 AI 产品”就必须在小程序里塞一个大模型，让用户实时聊天或者实时画",
+          "date_iso": "2026-12-30T03:33:52+00:00",
+          "date": "2026-12-30 11:33",
           "source": "人人都是产品经理"
         },
         {
-          "title": "OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主执行多步骤任务",
-          "link": "https://www.woshipm.com/ai/6518847.html",
-          "summary": "GPT-6.3 Astra 的 Persistent Mode 让 Codex 能在同一次运行中持续推进多步骤任务：用 /plan 问清目标，等待时不消耗 Token，过程中还能继续引导，代价是长跑更烧额度。 过去使用编程 Agent，常见",
-          "date_iso": "2026-12-29T03:34:41+00:00",
-          "date": "2026-12-29 11:34",
+          "title": "AI会N种移动端布局，你却只会说“做得好看一点”",
+          "link": "https://www.woshipm.com/ai/6519446.html",
+          "summary": "当AI生成的页面总是不符合预期，你是否也习惯用“高级一点”“简洁一点”来模糊指令？问题可能出在布局选择上。本文系统梳理14种常见移动端布局，从文字列表到瀑布流，结合动图解析各自原理与适用场景，助你精准指导AI，告别反复试错。 当AI生成的页",
+          "date_iso": "2026-12-30T03:17:14+00:00",
+          "date": "2026-12-30 11:17",
           "source": "人人都是产品经理"
         },
         {
-          "title": "Anthropic 出 1 亿美金做湿实验验证，AI 制药到底卡在哪",
-          "link": "https://www.woshipm.com/ai/6518841.html",
-          "summary": "进入临床的候选药物约 90% 会失败，首批 AI 设计的 Rentosertib、GB-0895 已到三期却仍未获批。作者梳理 Decagon AI 研究者的复盘，指出 AI 制药真正的瓶颈是湿实验反馈闭环。 进入临床试验的候选药物，大约 ",
-          "date_iso": "2026-12-29T03:33:50+00:00",
-          "date": "2026-12-29 11:33",
+          "title": "“国补最后三天”，是谁在催你下单？",
+          "link": "https://www.yunyingpai.com/news/1073562.html",
+          "summary": "2026年度的补贴安排即将走到年底，和2027年彻底取消消费品以旧换新政策，显然是两回事。《新京报》此前也报道 […]",
+          "date_iso": "2026-12-30T03:14:36+00:00",
+          "date": "2026-12-30 11:14",
+          "source": "运营派"
+        },
+        {
+          "title": "年度AI盘点：AI和我们重新分工的这一年",
+          "link": "https://www.woshipm.com/ai/6519383.html",
+          "summary": "今年最典型的例子，大家都知道，就在3月，龙虾OpenClaw突然走红，深圳腾讯大厦楼下专门设了安装站，近千人排队。那会儿，咱们学习圈也专门教大家怎么把OpenClaw装起来。 AI接过更多活儿，人得接住最后的判断。 年底了，各种年度盘点陆续",
+          "date_iso": "2026-12-30T03:01:12+00:00",
+          "date": "2026-12-30 11:01",
           "source": "人人都是产品经理"
         },
         {
-          "title": "毫无保留地分享一下，我们折腾了一整年的AI+短视频制作的全套工作流。",
-          "link": "https://www.woshipm.com/ai/6518837.html",
-          "summary": "从脚本设计、粗剪、AI 视频素材到代码动效，作者把折腾一年的 AI+短视频工作流完整拆开：以前一分半视频要一天，现在四五分钟也能一天做完，大部分动效交给 Codex 写代码。 最近，有很多小伙伴在我们短视频下面问，我们的视频到底是怎么做出来",
-          "date_iso": "2026-12-29T03:33:04+00:00",
-          "date": "2026-12-29 11:33",
-          "source": "人人都是产品经理"
-        },
-        {
-          "title": "用AI复盘一年的微信聊天记录！我把工具开源了（附教程）",
-          "link": "https://www.woshipm.com/ai/6518834.html",
-          "summary": "把近半年 8,994 条微信聊天记录交给 AI，跑出一份带真实日期和原话证据的年度复盘报告。作者把整套流程打包成开源 Skill，电脑上三步跑通，手机上也能直接抄提示词。 一到年底，很多人都想写份年终总结，可翻半天相册和备忘录，憋出来的还是",
-          "date_iso": "2026-12-29T03:32:03+00:00",
-          "date": "2026-12-29 11:32",
+          "title": "AI 做的 UI 一股 AI 味？怎么一眼就看出问题？这 10 个细节改完就对味了！",
+          "link": "https://www.woshipm.com/ai/6519380.html",
+          "summary": "看下图，改之前，点进【音乐节海报】，出现的是几行灰条，接着又变成了 3 个小圆圈。看下图，「改前」把文件名这一栏拉窄，3 个文件名都变成了「音乐节海报_主视觉设…方案B.png」，把标题结尾的优先级呈现了出来。 你们有没有发现，AI 做 U",
+          "date_iso": "2026-12-30T02:59:49+00:00",
+          "date": "2026-12-30 10:59",
           "source": "人人都是产品经理"
         }
       ]
@@ -93,84 +93,84 @@
       "title": "互联网行业",
       "items": [
         {
-          "title": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
-          "link": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article",
+          "title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
+          "link": "https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b?utm_source=rss&utm_medium=article",
           "summary": "点击查看原文>",
-          "date_iso": "2026-12-29T13:08:01+00:00",
-          "date": "2026-12-29 21:08",
+          "date_iso": "2026-12-30T12:00:00+00:00",
+          "date": "2026-12-30 20:00",
           "source": "InfoQ 中文"
         },
         {
-          "title": "亚马逊云科技通过托管 S3 表功能简化了从 Hive 到 Iceberg 的迁移",
-          "link": "https://www.infoq.cn/article/ZHHT8sViXcZ2W3DAJKJ7?utm_source=rss&utm_medium=article",
+          "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+          "link": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
           "summary": "点击查看原文>",
-          "date_iso": "2026-12-29T13:00:00+00:00",
-          "date": "2026-12-29 21:00",
+          "date_iso": "2026-12-30T11:04:22+00:00",
+          "date": "2026-12-30 19:04",
           "source": "InfoQ 中文"
         },
         {
-          "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
-          "link": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article",
+          "title": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
+          "link": "https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9?utm_source=rss&utm_medium=article",
           "summary": "点击查看原文>",
-          "date_iso": "2026-12-29T12:00:00+00:00",
-          "date": "2026-12-29 20:00",
+          "date_iso": "2026-12-30T11:00:59+00:00",
+          "date": "2026-12-30 19:00",
           "source": "InfoQ 中文"
         },
         {
-          "title": "从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫",
-          "link": "https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz?utm_source=rss&utm_medium=article",
+          "title": "Cloudflare 针对 Workers 和 Durable Object 推出了支出限额",
+          "link": "https://www.infoq.cn/article/j2qARufR74pAocOowN8q?utm_source=rss&utm_medium=article",
           "summary": "点击查看原文>",
-          "date_iso": "2026-12-29T11:57:44+00:00",
-          "date": "2026-12-29 19:57",
+          "date_iso": "2026-12-30T11:00:00+00:00",
+          "date": "2026-12-30 19:00",
           "source": "InfoQ 中文"
         },
         {
-          "title": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
-          "link": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article",
+          "title": "Devframe：一个适用于可插拔开发工具的、框架无关的基础架构",
+          "link": "https://www.infoq.cn/article/eUWaqIfApBLcBNB44exF?utm_source=rss&utm_medium=article",
           "summary": "点击查看原文>",
-          "date_iso": "2026-12-29T11:47:47+00:00",
-          "date": "2026-12-29 19:47",
+          "date_iso": "2026-12-30T10:00:00+00:00",
+          "date": "2026-12-30 18:00",
           "source": "InfoQ 中文"
         },
         {
-          "title": "谷歌 ML Kit Decisions API：为 Android 带来基于文本与图像的快速决策能力",
-          "link": "https://www.infoq.cn/article/b6XVwu0y7Lv1WlTaaz7d?utm_source=rss&utm_medium=article",
-          "summary": "点击查看原文>",
-          "date_iso": "2026-12-29T11:00:00+00:00",
-          "date": "2026-12-29 19:00",
-          "source": "InfoQ 中文"
+          "title": "原力灵机临界点签约共研，回应大模型冲击",
+          "link": "https://www.tmtpost.com/8257564.html",
+          "summary": "12月29日的签约仪式后，两位创始人用30多分钟回答了同一个问题，通用大模型冲到面前之后，模型加灵巧手的组合还剩多少空间。",
+          "date_iso": "2026-12-30T11:56:26+08:00",
+          "date": "2026-12-30 11:56",
+          "source": "钛媒体"
         },
         {
-          "title": "3位工程师如何驾驭Agent军团？",
-          "link": "https://www.infoq.cn/video/WDduD8NBBlpuBmmbf7EF?utm_source=rss&utm_medium=article",
-          "summary": "点击查看原文>",
-          "date_iso": "2026-12-29T10:17:20+00:00",
-          "date": "2026-12-29 18:17",
-          "source": "InfoQ 中文"
+          "title": "爱美客3.3亿赎回童颜针，但医美行业的牌照红利到期了",
+          "link": "https://www.tmtpost.com/8257472.html",
+          "summary": "赔钱拿回代理权，市场已翻了天。",
+          "date_iso": "2026-12-30T11:25:00+08:00",
+          "date": "2026-12-30 11:25",
+          "source": "钛媒体"
         },
         {
-          "title": "Prettier 迁移实验：迁到 Rust 后，最大的提速竟来自省掉 Node.js 启动",
-          "link": "https://www.infoq.cn/article/2J6aqdlKGzGYBi9C2kmf?utm_source=rss&utm_medium=article",
-          "summary": "点击查看原文>",
-          "date_iso": "2026-12-29T10:00:00+00:00",
-          "date": "2026-12-29 18:00",
-          "source": "InfoQ 中文"
+          "title": "基金市场概况与资产配置观点（12.21—12.27）",
+          "link": "https://www.tmtpost.com/8257584.html",
+          "summary": "在基金市场，新发基金募集份额合计257.27亿份，其中纯债型基金占比七成，22只基金产品发生清盘。权益市场震荡回落，汽车等板块领涨，混合型、股票型等主流权益类基金中仅两成实现正收益。债市整体震荡上行，受市场环境影响，八成纯债型基金实现正收益",
+          "date_iso": "2026-12-30T11:18:55+08:00",
+          "date": "2026-12-30 11:18",
+          "source": "钛媒体"
         },
         {
-          "title": "刚从古巴回来，我镜头里的港口被美国炸了",
-          "link": "4917993",
-          "summary": "",
-          "date_iso": "2026-12-29T13:38:51+08:00",
-          "date": "2026-12-29 13:38",
-          "source": "虎嗅"
+          "title": "上市公司TOP5济安评估（12月21日至12月27日）",
+          "link": "https://www.tmtpost.com/8257573.html",
+          "summary": "本周机构调研热度较上周相比有所降温，单家公司接待的机构数量也同步下滑，头部标的的扎堆调研效应有所减弱。调研数据不仅反映了资金关注方向，也折射出当前行业景气度的变化趋势。谁是本周最受机构青睐的公司？",
+          "date_iso": "2026-12-30T11:18:41+08:00",
+          "date": "2026-12-30 11:18",
+          "source": "钛媒体"
         },
         {
-          "title": "奔驰的第二次“国产”",
-          "link": "4917992",
-          "summary": "",
-          "date_iso": "2026-12-29T13:35:02+08:00",
-          "date": "2026-12-29 13:35",
-          "source": "虎嗅"
+          "title": "互联网大厂，全面重资产化",
+          "link": "https://www.tmtpost.com/8257444.html",
+          "summary": "大厂换骨，算力入表。",
+          "date_iso": "2026-12-30T11:16:00+08:00",
+          "date": "2026-12-30 11:16",
+          "source": "钛媒体"
         }
       ]
     },
@@ -179,83 +179,83 @@
       "title": "美妆护肤",
       "items": [
         {
-          "title": "Beauty Blitz Parent, GBI Holdings, Raises $15 Million as Live-Selling Business Soars on WhatNot",
-          "link": "https://wwd.com/beauty-industry-news/beauty-features/beauty-blitz-live-sales-investment-tiktok-whatnot-gbi-1239509225/",
-          "summary": "The growth investment was made by KarpReilly, the Connecticut-based private equity firm that was previously an early inv",
-          "date_iso": "2026-12-29T05:01:00+00:00",
-          "date": "2026-12-29 13:01",
+          "title": "Pharrell Williams’ Billionaire Boys Club to Close Its Two U.S. Standalone Flagships in January",
+          "link": "https://wwd.com/footwear-news/shoe-industry-news/pharrell-williams-billionaire-boys-club-store-closures-1239514726/",
+          "summary": "The streetwear brand will close its Miami store on Jan. 3 and its NYC door on Jan. 10.",
+          "date_iso": "2026-12-29T20:48:28+00:00",
+          "date": "2026-12-30 04:48",
           "source": "WWD"
         },
         {
-          "title": "Louis Vuitton Goes Deep With Epi Collection",
-          "link": "https://wwd.com/accessories-news/leather-goods/louis-vuitton-epi-collection-leather-2027-1239503240/",
-          "summary": "The French luxury giant will dedicate windows worldwide to a new, more supple iteration of the grained leather — along w",
-          "date_iso": "2026-12-29T05:01:00+00:00",
-          "date": "2026-12-29 13:01",
+          "title": "Rita Ora Gleams in Glossy Winter Ensemble at Dick Clark’s New Year’s Rockin’ Eve Press Conference",
+          "link": "https://wwd.com/pop-culture/celebrity-news/rita-ora-glossy-winter-ensemble-times-square-nye-press-1239515408/",
+          "summary": "Ora appeared in a vibrant red Kulakovsky coat and sleek black boots.",
+          "date_iso": "2026-12-29T20:35:03+00:00",
+          "date": "2026-12-30 04:35",
           "source": "WWD"
         },
         {
-          "title": "Meet the Super-Sellers Driving TikTok Shop’s Creator Economy",
-          "link": "https://wwd.com/beauty-industry-news/beauty-features/top-tiktok-shop-affiliate-creators-beauty-fashion-1239511046/",
-          "summary": "As social commerce continues to grow Stateside, an increasingly powerful cohort of TikTok Shop affiliates has one object",
-          "date_iso": "2026-12-29T05:01:00+00:00",
-          "date": "2026-12-29 13:01",
+          "title": "The 11 Best Activewear Brands of 2026",
+          "link": "https://wwd.com/shop/shop-fashion/best-activewear-brands-to-shop-online-this-year-1238989501/",
+          "summary": "These sartorial winners have mastered the balance between performance and lifestyle. Here's what to snag from their onli",
+          "date_iso": "2026-12-29T20:27:31+00:00",
+          "date": "2026-12-30 04:27",
           "source": "WWD"
         },
         {
-          "title": "How mini beauty became big business",
-          "link": "https://www.glossy.co/beauty/how-mini-beauty-became-big-business/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-          "summary": "Sample sizes and gifts with purchase have been a mainstay in beauty for decades, with complimentary blister packs of eye",
-          "date_iso": "2026-12-29T05:00:00+00:00",
-          "date": "2026-12-29 13:00",
-          "source": "Glossy"
-        },
-        {
-          "title": "The 6 biggest fashion and luxury controversies of 2026",
-          "link": "https://www.glossy.co/fashion/biggest-fashion-luxury-controversies-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-          "summary": "From Shein’s acquisition of Everlane and a $300 million fashion-tech fraud to renewed scrutiny of luxury craftsmanship, ",
-          "date_iso": "2026-12-29T05:00:00+00:00",
-          "date": "2026-12-29 13:00",
-          "source": "Glossy"
-        },
-        {
-          "title": "How Uniqlo grew its North American business by 35% in 2026",
-          "link": "https://www.glossy.co/fashion/how-uniqlo-grew-its-north-american-business-by-35-in-2026/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
-          "summary": "Uniqlo, the Japanese purveyor of affordable, high-quality apparel, has become a household name for many in the U.S. Budg",
-          "date_iso": "2026-12-29T05:00:00+00:00",
-          "date": "2026-12-29 13:00",
-          "source": "Glossy"
-        },
-        {
-          "title": "Beauty’s Got Milk: The Most Recent Lactose-Inspired Launches by Haus Labs, E.l.f. Skin and More",
-          "link": "https://wwd.com/beauty-industry-news/beauty-features/most-recent-milky-beauty-launches-1239500773/",
-          "summary": "After the “OG” milky boom of 2025, brands are back on the beverage, incorporating its texture and tone into their latest",
-          "date_iso": "2026-12-29T05:00:00+00:00",
-          "date": "2026-12-29 13:00",
+          "title": "The Shoe Styles Inde Navarrette Wore As She Became an Overnight Sensation After ‘Obsession’",
+          "link": "https://wwd.com/footwear-news/shoe-trends/inde-navarrette-obsession-golden-globes-shoe-styles-1239515270/",
+          "summary": "See the first-ever Golden Globe nominee's shoe evolution.",
+          "date_iso": "2026-12-29T19:30:44+00:00",
+          "date": "2026-12-30 03:30",
           "source": "WWD"
         },
         {
-          "title": "EXCLUSIVE: Drake’s Better World Fragrance House Partners with Candlelight Concerts",
-          "link": "https://wwd.com/beauty-industry-news/fragrance/drake-better-world-fragrance-partnership-1239508971/",
-          "summary": "Launched in 2021, the scent label will come to life in a limited concert series run, reimainging a slate of the artist's",
-          "date_iso": "2026-12-29T05:00:00+00:00",
-          "date": "2026-12-29 13:00",
+          "title": "One of Michael Jordan’s Most Important Sneakers Is Getting a Major Update With Snakeskin",
+          "link": "https://wwd.com/footwear-news/sneaker-news/air-jordan-12-retro-heritage-reimagined-release-date-ja7878-001-1239515185/",
+          "summary": "Western-style stitching is also featured on the upcoming Heritage Reimagined style.",
+          "date_iso": "2026-12-29T19:02:16+00:00",
+          "date": "2026-12-30 03:02",
           "source": "WWD"
         },
         {
-          "title": "Best Men’s Red Carpet Looks of 2026",
-          "link": "https://wwd.com/pop-culture/celebrity-news/best-mens-red-carpet-looks-2026-1239514167/",
-          "summary": "From Alexander Skarsgård to A$AP Rocky, the competition for a spot on the men’s best-dressed list has never been fiercer",
-          "date_iso": "2026-12-28T22:02:48+00:00",
-          "date": "2026-12-29 06:02",
+          "title": "Five London Hotels Worth a Visit When They Open in 2027",
+          "link": "https://wwd.com/eye/lifestyle/five-london-hotels-definitely-worth-visit-when-open-2027-1239514450/",
+          "summary": "With jazz speakeasies, penthouse observatories and icy martinis on offer, there’s something for every type of visitor at",
+          "date_iso": "2026-12-29T19:00:00+00:00",
+          "date": "2026-12-30 03:00",
           "source": "WWD"
         },
         {
-          "title": "H.E.R. Keeps It Casual in Puffer Jacket and T-shirt at Knicks Game in Madison Square Garden",
-          "link": "https://wwd.com/pop-culture/celebrity-news/h-e-r-puffer-jacket-t-shirt-knicks-madison-square-garden-1239514157/",
-          "summary": "The singer sported an oversized black nylon jacket over a “FREE H.E.R.” T-shirt.",
-          "date_iso": "2026-12-28T21:32:24+00:00",
-          "date": "2026-12-29 05:32",
+          "title": "Shockwaves in the Caribbean: How the U.S. Airstrike on Cuba Impacts Apparel Sourcing",
+          "link": "https://wwd.com/sourcing-journal/trade/how-the-u-s-airstrike-on-cuba-impacts-apparel-sourcing-1239514674/",
+          "summary": "Could geopolitical risk increase for apparel manufacturers in the Caribbean Basin?",
+          "date_iso": "2026-12-29T18:25:11+00:00",
+          "date": "2026-12-30 02:25",
+          "source": "WWD"
+        },
+        {
+          "title": "Tech Tuesday: Nedap Goes Big at NRF Big Show",
+          "link": "https://wwd.com/sourcing-journal/industry-news/nedap-goes-big-at-nrf-big-show-1239514879/",
+          "summary": "Rezolve Ai said it is expanding its commercial strategy as part of a longer-term strategic plan.",
+          "date_iso": "2026-12-29T18:01:03+00:00",
+          "date": "2026-12-30 02:01",
+          "source": "WWD"
+        },
+        {
+          "title": "James Harden’s Adidas Sneaker Gets a Pan-African Makeup Through a Paris Creative Studio Collab",
+          "link": "https://wwd.com/footwear-news/sneaker-news/jah-jah-adidas-harden-vol-11-release-date-lb9018-1239514896/",
+          "summary": "Jah Jah is collaborating with Adidas for the third time in less than a year.",
+          "date_iso": "2026-12-29T17:57:04+00:00",
+          "date": "2026-12-30 01:57",
+          "source": "WWD"
+        },
+        {
+          "title": "Kering Facing Another Controversial Online Video",
+          "link": "https://wwd.com/business-news/business-features/kering-luca-de-meo-controversial-online-video-vics-1239514815/",
+          "summary": "The video shows CEO Luca de Meo making comments about the group's VICs that are sparking backlash.",
+          "date_iso": "2026-12-29T17:56:27+00:00",
+          "date": "2026-12-30 01:56",
           "source": "WWD"
         }
       ]
@@ -265,83 +265,83 @@
       "title": "AI 行业",
       "items": [
         {
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+          "date_iso": "2026-12-30T00:02:26+00:00",
+          "date": "2026-12-30 08:02",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+          "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, ventur",
+          "date_iso": "2026-12-29T23:23:56+00:00",
+          "date": "2026-12-30 07:23",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his",
+          "date_iso": "2026-12-29T18:02:50-05:00",
+          "date": "2026-12-30 07:02",
+          "source": "The Verge AI"
+        },
+        {
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate m",
+          "date_iso": "2026-12-29T20:15:00+00:00",
+          "date": "2026-12-30 04:15",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the se",
+          "date_iso": "2026-12-29T16:05:00+00:00",
+          "date": "2026-12-30 00:05",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pri",
+          "date_iso": "2026-12-29T15:45:00+00:00",
+          "date": "2026-12-29 23:45",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "A guide to Congress’ big plans for Big Tech",
+          "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+          "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll ge",
+          "date_iso": "2026-12-29T09:17:59-05:00",
+          "date": "2026-12-29 22:17",
+          "source": "The Verge AI"
+        },
+        {
+          "title": "PlayStation has been training AI on your personal data for months",
+          "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for t",
+          "date_iso": "2026-12-29T09:14:03-05:00",
+          "date": "2026-12-29 22:14",
+          "source": "The Verge AI"
+        },
+        {
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about",
+          "date_iso": "2026-12-29T06:11:29-05:00",
+          "date": "2026-12-29 19:11",
+          "source": "The Verge AI"
+        },
+        {
           "title": "AI’s gift to workers in 2027 could be more security holes to patch",
           "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
           "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, pote",
           "date_iso": "2026-12-28T22:30:28+00:00",
           "date": "2026-12-29 06:30",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Can a word-guessing game keep AI under control?",
-          "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it soun",
-          "date_iso": "2026-12-28T21:27:00+00:00",
-          "date": "2026-12-29 05:27",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-          "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-          "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI ",
-          "date_iso": "2026-12-28T20:33:01+00:00",
-          "date": "2026-12-29 04:33",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "I’m ready to hand my inbox over to AI",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-          "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next da",
-          "date_iso": "2026-12-28T11:33:04-05:00",
-          "date": "2026-12-29 00:33",
-          "source": "The Verge AI"
-        },
-        {
-          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-          "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will ",
-          "date_iso": "2026-12-28T10:13:10-05:00",
-          "date": "2026-12-28 23:13",
-          "source": "The Verge AI"
-        },
-        {
-          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-          "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-          "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export cont",
-          "date_iso": "2026-12-27T22:15:00+00:00",
-          "date": "2026-12-28 06:15",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-          "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-          "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-          "date_iso": "2026-12-27T19:32:22+00:00",
-          "date": "2026-12-28 03:32",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Asia-Pacific ends 2026 on high cyber alert",
-          "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-          "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data br",
-          "date_iso": "2026-12-27T17:00:00+00:00",
-          "date": "2026-12-28 01:00",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-          "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers h",
-          "date_iso": "2026-12-26T21:30:32+00:00",
-          "date": "2026-12-27 05:30",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-          "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of us",
-          "date_iso": "2026-12-26T18:25:12+00:00",
-          "date": "2026-12-27 02:25",
           "source": "TechCrunch AI"
         }
       ]
