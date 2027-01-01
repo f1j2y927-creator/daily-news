@@ -1,89 +1,89 @@
 {
-  "generated_at": "2026-12-31T12:49:55.168811+08:00",
-  "generated_at_cst": "2026-12-31 12:49",
+  "generated_at": "2027-01-01T13:06:58.348584+08:00",
+  "generated_at_cst": "2027-01-01 13:06",
   "categories": [
     {
       "key": "newmedia",
       "title": "新媒体运营",
       "items": [
         {
-          "title": "88句好文案，陪你重温2026年",
-          "link": "https://www.yunyingpai.com/paperwork/1073649.html",
-          "summary": "又到一年一度的年终盘点，88句文案被按序号整理出来，从品牌短片到地铁标语都有，其中既有“虚岁”这样的时间感慨， […]",
-          "date_iso": "2026-12-31T04:25:42+00:00",
-          "date": "2026-12-31 12:25",
+          "title": "从敲键盘到开口说：跟AI打交道，为什么啰嗦比简洁更管用？",
+          "link": "https://www.woshipm.com/ai/6520768.html",
+          "summary": "君子动口，AI动手。罗老师在跨年演讲上正式发布了得到AI耳机，耳机早就不稀奇了，它到底哪儿不一样？从敲键盘到张嘴说话，咱们跟AI打交道的方式正在变化：中文常用汉字有3500个，过去靠ASR猜同音字很难，如今给AI的上下文越充分，它理解得越准",
+          "date_iso": "2027-01-01T04:38:45+00:00",
+          "date": "2027-01-01 12:38",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "闲鱼和美团，都盯上了你的副业",
+          "link": "https://www.yunyingpai.com/news/1073675.html",
+          "summary": "一个有意思的变化是，过去很长一段时间，大厂争夺的是看得见的资源，比如商品、仓网、骑手等，但在过去一年，大厂却集 […]",
+          "date_iso": "2027-01-01T02:25:05+00:00",
+          "date": "2027-01-01 10:25",
           "source": "运营派"
         },
         {
-          "title": "8个关键词，记录短剧被AI改写的一年",
-          "link": "https://www.yunyingpai.com/news/1073651.html",
-          "summary": "2026年，短剧行业被AI改写了规则。八个关键词复盘这一年：Seedance 2.0、上桌、大红果时代、AI艺 […]",
-          "date_iso": "2026-12-31T03:45:43+00:00",
-          "date": "2026-12-31 11:45",
+          "title": "三个办公 AI 的免费额度一对比还是workbuddy靠谱",
+          "link": "https://www.woshipm.com/ai/6520710.html",
+          "summary": "办公AI免费额度哪家强？数字大不代表耐用。WorkBuddy、豆包、千问三家免费版对比，同样签到领额度，实际使用体验天差地别。本文拆解积分计价规则与模型倍率，揭示“一分钱一分货”的真相，帮你找到最划算的白嫖姿势。 最近同时用了几个办公AI，",
+          "date_iso": "2027-01-01T02:20:11+00:00",
+          "date": "2027-01-01 10:20",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "货拉拉MOSS-基于Harness在数据开发AI Agent的落地实践",
+          "link": "https://www.woshipm.com/ai/6520731.html",
+          "summary": "从 SQL 生成到可信交付：AI 自主完成率 98+% 背后，是一套「证据即交付」的数据开发框架 摘要 本文以大数据数据开发领域AI Agent产品 MOSS 为背景，介绍其背后的 Harness 工程在数据开发领域的落地实践。Harnes",
+          "date_iso": "2027-01-01T01:44:20+00:00",
+          "date": "2027-01-01 09:44",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "产品经理做到超低消耗Token的AI原生出海合规知识库？",
+          "link": "https://www.woshipm.com/ai/6520662.html",
+          "summary": "面对出海合规的高频政策变动与高昂Token成本，作者弃用重型框架，用Python标准库自研Publisher Copilot，将成本压至日均不足5分钱。本文从6个Sub-Agent拆分、沙箱双闸门质检到飞书卡片交互，完整拆解一套低耗、高可用",
+          "date_iso": "2027-01-01T01:17:03+00:00",
+          "date": "2027-01-01 09:17",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "AI的转折之年：资本重估、入口重构与人的价值",
+          "link": "https://www.woshipm.com/ai/6520399.html",
+          "summary": "2026年末回望AI，技术浪漫主义正在退潮。Anthropic万亿美元上市、英伟达变身“算力央行”、大厂集体收缩入口，资本、组织与商业模式的全面校准已经开始。本文从资本定价、变现悖论、入口之争等十大维度，拆解AI产业从信仰走向现实的关键转折",
+          "date_iso": "2027-01-01T01:01:53+00:00",
+          "date": "2027-01-01 09:01",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "回顾半年AI实践，重新思考AI时代的知行合一",
+          "link": "https://www.woshipm.com/zhichang/6517970.html",
+          "summary": "从“知道”到“做到”，中间隔着什么？本文作者通过三个AI使用中的真实经历，揭示了认知与行动之间的鸿沟。当技术能力早已具备，为何方案迟迟不落地？当交互方式改变，为何曾经的好习惯会退化？本文不仅反思了知行合一的本质，更提炼出一套指导自我实践的模",
+          "date_iso": "2027-01-01T00:14:31+00:00",
+          "date": "2027-01-01 08:14",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "马化腾创业28年，决定让腾讯重新创业",
+          "link": "https://www.woshipm.com/ai/6520721.html",
+          "summary": "2026年的最后一天，马化腾给腾讯员工写了一封信。 看完之后，突然觉得，这封信也挺适合发给我们这些普通人的。 毕竟，一家成立了28年，拥有十几亿用户、市值数万亿的互联网巨头，都开始担心自己过去积累的成功经验，会成为未来发展的绊脚石。 咱们这",
+          "date_iso": "2026-12-31T15:24:05+00:00",
+          "date": "2026-12-31 23:24",
+          "source": "人人都是产品经理"
+        },
+        {
+          "title": "腾讯新年内部信明确 AI 三大方向",
+          "link": "https://www.yunyingpai.com/user/1073673.html",
+          "summary": "腾讯总办发布2026年全员内部信，明确提出面向AI时代的下一阶段方向：加大AI业务投入，推动微信、游戏、广告、 […]",
+          "date_iso": "2026-12-31T09:44:10+00:00",
+          "date": "2026-12-31 17:44",
           "source": "运营派"
         },
         {
-          "title": "剧变时代建立品牌灵活性：扎根内核，随风生长",
-          "link": "https://www.yunyingpai.com/user/1073645.html",
-          "summary": "过去靠稳定环境吃红利，如今品牌面对的是持续的颠覆。文章从品牌架构、表达方式、组织内部到柔韧性四个层面，讲灵活性 […]",
-          "date_iso": "2026-12-31T03:12:57+00:00",
-          "date": "2026-12-31 11:12",
-          "source": "运营派"
-        },
-        {
-          "title": "营销人跳槽前必看：别只盯薪资，这8个维度决定值不值得去",
-          "link": "https://www.woshipm.com/zhichang/6520271.html",
-          "summary": "跳槽时只盯薪资，往往容易踩坑。文章给出一套跨境营销人的公司评估框架：先看产品竞争力与品牌定位，再看商业化能力、发展阶段、营销团队、老板与直属领导，最后把薪资和绩效放在一起做综合评分，业务层面还会看SEO、EDM、ROI这些实打实的指标。 营",
-          "date_iso": "2026-12-31T03:02:44+00:00",
-          "date": "2026-12-31 11:02",
-          "source": "人人都是产品经理"
-        },
-        {
-          "title": "剧变时代建立品牌灵活性：扎根内核，随风生长",
-          "link": "https://www.woshipm.com/share/6520263.html",
-          "summary": "过去靠稳定环境吃红利，如今品牌面对的是持续的颠覆。文章从品牌架构、表达方式、组织内部到柔韧性四个层面，讲灵活性如何扎根内核再随风生长：品牌由什么定义不能动，如何呈现该调就调，视觉上甚至可以建一套“调性光谱”。 过去几十年，品牌负责人们碰了好",
-          "date_iso": "2026-12-31T03:01:48+00:00",
-          "date": "2026-12-31 11:01",
-          "source": "人人都是产品经理"
-        },
-        {
-          "title": "复盘ChatGPT 5 次交互改版：从对话框到工作台",
-          "link": "https://www.woshipm.com/ucd/6520245.html",
-          "summary": "过去半年，OpenAI把原本做Vibe Coding的Codex并入ChatGPT，界面从极简对话框变成可组合的工作台。文章按版本复盘了文件管理、入口冲突、分栏布局等几次改版，并给出迁移到自家B端项目的方法。 作为交互设计师，我们一定要持续",
-          "date_iso": "2026-12-31T02:47:26+00:00",
-          "date": "2026-12-31 10:47",
-          "source": "人人都是产品经理"
-        },
-        {
-          "title": "字节 SeedWorld 诞生记",
-          "link": "https://www.woshipm.com/ai/6520242.html",
-          "summary": "2026年的最后一个月，字节在空间智能牌桌上连落两子：分体式头显PICO Space Pro，以及世界模型Doubao-Seed-World-1.0。文章复盘了SeedWorld从视频生成到注入物理因果的路径，也记录了PICO Space ",
-          "date_iso": "2026-12-31T02:46:41+00:00",
-          "date": "2026-12-31 10:46",
-          "source": "人人都是产品经理"
-        },
-        {
-          "title": "具身智能的本质是娱乐业",
-          "link": "https://www.woshipm.com/embodied/6520236.html",
-          "summary": "具身智能企业总被按科技产业的尺子来量，换个角度就清楚：机器人跑马拉松、走猫步、上春晚、签偶像代言，本质上都是在做娱乐业。智元给NORA冠以“具身偶像”的名号，背后是品牌代言、表演主持这类商业场景。 我们具身智能企业似乎总面临着偏见。总有一些",
-          "date_iso": "2026-12-31T02:42:18+00:00",
-          "date": "2026-12-31 10:42",
-          "source": "人人都是产品经理"
-        },
-        {
-          "title": "下一代社交App ，正在想办法让你赶紧离开",
-          "link": "https://www.woshipm.com/it/6520187.html",
-          "summary": "流量红利见顶，社交产品正集体转向线下与AI。Tinder Events 试水活动社交，国内平台则通过矩阵扩张、垂直细分和AI匹配寻找增量。本文复盘2026年关键变化，并预判2027年三大趋势：线下场景产品化、AI成为匹配基础设施、小圈层社交",
-          "date_iso": "2026-12-31T02:41:25+00:00",
-          "date": "2026-12-31 10:41",
-          "source": "人人都是产品经理"
-        },
-        {
-          "title": "Claude Code、Codex、Orca、T3 Code、Herdr、Multica 怎么选？",
-          "link": "https://www.woshipm.com/ai/6520228.html",
-          "summary": "Claude Code、Codex、Orca、T3 Code、Herdr、Multica、DSH、Pi，名字多到没法塞进一张排行榜。文章把这些工具按执行工具、管理器和团队平台分成三层，给出选型表与一周小试点的方法，帮开发者先缩小候选范围。 ",
-          "date_iso": "2026-12-31T02:41:09+00:00",
-          "date": "2026-12-31 10:41",
+          "title": "从夸克Kbot的实测看浏览器Agent的进化",
+          "link": "https://www.woshipm.com/ai/6520622.html",
+          "summary": "昨天下午3点半，我在夸克浏览器里看阮一峰老师的科技爱好者周刊第424期，这期讲Awesome仓库为什么没用了，里面有个判断：信息采集这种工作更适合交给AI。巧的是，往右数两个标签页，夸克Kbot正在Unsplash上替我采集信息。 昨天下午",
+          "date_iso": "2026-12-31T09:37:18+00:00",
+          "date": "2026-12-31 17:37",
           "source": "人人都是产品经理"
         }
       ]
@@ -93,83 +93,83 @@
       "title": "互联网行业",
       "items": [
         {
-          "title": "Java 近期新闻：Oracle CSPU、jitNN、JNoSQL、Grails、LangChain4j CDI、Eclipse Conatia",
-          "link": "https://www.infoq.cn/article/wEvOAMjYXg1RMUfVz2Vz?utm_source=rss&utm_medium=article",
+          "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+          "link": "https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&utm_medium=article",
           "summary": "点击查看原文>",
-          "date_iso": "2026-12-31T12:00:00+00:00",
-          "date": "2026-12-31 20:00",
+          "date_iso": "2027-01-01T12:00:00+00:00",
+          "date": "2027-01-01 20:00",
           "source": "InfoQ 中文"
         },
         {
-          "title": "转转 AI 业务大表迁入 OceanBase 的三步调优实战：从 1200GB 到 200GB",
-          "link": "https://www.infoq.cn/article/xJvXl5Vf6PQTLOi2PrOz?utm_source=rss&utm_medium=article",
+          "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+          "link": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
           "summary": "点击查看原文>",
-          "date_iso": "2026-12-31T11:22:11+00:00",
-          "date": "2026-12-31 19:22",
+          "date_iso": "2027-01-01T11:00:00+00:00",
+          "date": "2027-01-01 19:00",
           "source": "InfoQ 中文"
         },
         {
-          "title": "Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI",
-          "link": "https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m?utm_source=rss&utm_medium=article",
+          "title": "Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议",
+          "link": "https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq?utm_source=rss&utm_medium=article",
           "summary": "点击查看原文>",
-          "date_iso": "2026-12-31T11:00:00+00:00",
-          "date": "2026-12-31 19:00",
+          "date_iso": "2027-01-01T10:00:00+00:00",
+          "date": "2027-01-01 18:00",
           "source": "InfoQ 中文"
         },
         {
-          "title": "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！",
-          "link": "https://www.infoq.cn/article/EKrP3lY7L47yR1dtyWE4?utm_source=rss&utm_medium=article",
-          "summary": "点击查看原文>",
-          "date_iso": "2026-12-31T10:40:21+00:00",
-          "date": "2026-12-31 18:40",
-          "source": "InfoQ 中文"
-        },
-        {
-          "title": "Kiro Crew 保障软件工厂每周千条 PR 稳定交付",
-          "link": "https://www.infoq.cn/article/jykKeNfwExF3imqZfjEM?utm_source=rss&utm_medium=article",
-          "summary": "点击查看原文>",
-          "date_iso": "2026-12-31T10:00:00+00:00",
-          "date": "2026-12-31 18:00",
-          "source": "InfoQ 中文"
-        },
-        {
-          "title": "邀您参与：2026 WorkBuddy企业版年度评选！",
-          "link": "https://www.infoq.cn/article/sO7irahYBCZD4916Q8iB?utm_source=rss&utm_medium=article",
-          "summary": "点击查看原文>",
-          "date_iso": "2026-12-31T09:00:00+00:00",
-          "date": "2026-12-31 17:00",
-          "source": "InfoQ 中文"
-        },
-        {
-          "title": "大疆的人才，大疆的对手",
-          "link": "4918747",
+          "title": "有城市8个楼盘开盘即售罄，国家统计局原副局长贺铿：房地产已见底",
+          "link": "4919057",
           "summary": "",
-          "date_iso": "2026-12-31T12:43:10+08:00",
-          "date": "2026-12-31 12:43",
+          "date_iso": "2027-01-01T12:46:26+08:00",
+          "date": "2027-01-01 12:46",
           "source": "虎嗅"
         },
         {
-          "title": "鸡蛋越来越贵的背后，究竟是花安心钱还是交智商税？",
-          "link": "4918746",
+          "title": "欧洲车企的危机有多大？路虎利润暴跌99%，比亚迪被禁售后要废掉路虎“设计权”",
+          "link": "4919056",
           "summary": "",
-          "date_iso": "2026-12-31T12:40:54+08:00",
-          "date": "2026-12-31 12:40",
+          "date_iso": "2027-01-01T12:14:38+08:00",
+          "date": "2027-01-01 12:14",
           "source": "虎嗅"
         },
         {
-          "title": "跨年行情何时启动？过去10年，9次开年放量",
-          "link": "4918745",
+          "title": "住2000万的大平层，也要忍受邻居蹲坑的噪音啊",
+          "link": "4919054",
           "summary": "",
-          "date_iso": "2026-12-31T12:40:33+08:00",
-          "date": "2026-12-31 12:40",
+          "date_iso": "2027-01-01T12:09:15+08:00",
+          "date": "2027-01-01 12:09",
           "source": "虎嗅"
         },
         {
-          "title": "2027年的七大投资悖论",
-          "link": "4918744",
-          "summary": "AI创造的价值，最终会流向谁？",
-          "date_iso": "2026-12-31T12:36:51+08:00",
-          "date": "2026-12-31 12:36",
+          "title": "对谈罗振宇：2027年值得关注的趋势及信号",
+          "link": "4918461",
+          "summary": "预判2027普通人的新机遇",
+          "date_iso": "2027-01-01T12:00:00+08:00",
+          "date": "2027-01-01 12:00",
+          "source": "虎嗅"
+        },
+        {
+          "title": "汽车国补只补新能源，2027年车市怎么走",
+          "link": "4919053",
+          "summary": "",
+          "date_iso": "2027-01-01T11:53:00+08:00",
+          "date": "2027-01-01 11:53",
+          "source": "虎嗅"
+        },
+        {
+          "title": "在沈阳，澡堂装下了游客的一天",
+          "link": "4919052",
+          "summary": "",
+          "date_iso": "2027-01-01T11:53:00+08:00",
+          "date": "2027-01-01 11:53",
+          "source": "虎嗅"
+        },
+        {
+          "title": "全球央行集体“叛变”：2026，降息梦碎的加息年",
+          "link": "4919049",
+          "summary": "",
+          "date_iso": "2027-01-01T11:40:47+08:00",
+          "date": "2027-01-01 11:40",
           "source": "虎嗅"
         }
       ]
@@ -179,83 +179,83 @@
       "title": "美妆护肤",
       "items": [
         {
-          "title": "Jeff Bezos’ Designer Sunglasses Have an Amazon Alternative (Of Course) and They’re On Sale for $8",
-          "link": "https://wwd.com/shop/shop-fashion/jeff-bezos-aviator-pilot-sunglasses-dupe-amazon-buy-online-1239516786/",
-          "summary": "It's fitting that the way to get the billionaire businessman's look for less is through his very own website.",
-          "date_iso": "2026-12-31T02:37:47+00:00",
-          "date": "2026-12-31 10:37",
+          "title": "GloRilla’s Plan to Make GloVerse the ‘DoorDash’ of Beauty Service Bookings",
+          "link": "https://wwd.com/beauty-industry-news/beauty-features/glorilla-beauty-brand-launch-gloverse-bookings-1239517147/",
+          "summary": "The Tennessee-born rapper's new platform officially launches Friday with an aim to streamline how clients find and book ",
+          "date_iso": "2027-01-01T05:01:00+00:00",
+          "date": "2027-01-01 13:01",
           "source": "WWD"
         },
         {
-          "title": "Carbitex Forms Customization Division",
-          "link": "https://wwd.com/footwear-news/shoe-industry-news/flexible-carbon-fiber-insole-customization-division-1239516443/",
-          "summary": "Flexible carbon fiber insole maker Carbitex is expanding operations through a new customization division.",
-          "date_iso": "2026-12-30T21:25:03+00:00",
-          "date": "2026-12-31 05:25",
+          "title": "Glossy Podcast: From AI agents to live shopping, here’s how fashion shopping is set to change in 2027",
+          "link": "https://www.glossy.co/podcasts/glossy-podcast-from-ai-agents-to-live-shopping-heres-how-fashion-shopping-is-set-to-change-in-2027/?utm_campaign=glossydis&utm_medium=rss&utm_source=general-rss",
+          "summary": "2026 saw several disruptions to how people shopped. Live shopping broke records, new consumer-facing AI tools launched, ",
+          "date_iso": "2027-01-01T05:00:00+00:00",
+          "date": "2027-01-01 13:00",
+          "source": "Glossy"
+        },
+        {
+          "title": "Kylie Jenner and Alix Earle Bring Two Takes on Winter Shade to the Slopes in Aspen",
+          "link": "https://wwd.com/pop-culture/celebrity-news/kylie-jenner-alix-earle-aspen-sunglasses-winter-style-1239517483/",
+          "summary": "Both paired their black sunglasses with fur-trimmed skiwear, Jenner in baby pink Arc'teryx and Earle in black.",
+          "date_iso": "2026-12-31T22:35:00+00:00",
+          "date": "2027-01-01 06:35",
           "source": "WWD"
         },
         {
-          "title": "Sidney Kimmel, Founder of Jones New York, Film Producer and Philanthropist, Dies at 98",
-          "link": "https://wwd.com/business-news/markets/sidney-kimmel-founder-chairman-ceo-of-jones-new-york-dies-98-1236242300/",
-          "summary": "Kimmel went on to have a second career in film production, founding and chairing Sidney Kimmel Entertainment, now SK Glo",
-          "date_iso": "2026-12-30T20:12:00+00:00",
-          "date": "2026-12-31 04:12",
+          "title": "‘Dick Clark’s New Year’s Rockin’ Eve’ 2027 Livestream: How to Watch the Ball Drop and Countdown Online for Free",
+          "link": "https://wwd.com/shop/shop-fashion/dick-clarks-new-years-rockin-eve-2027-livestream-ball-drop-online-free-1239515453/",
+          "summary": "Ryan Seacrest and Rita Ora co-host the celebrations live from Times Square and you can tune in online for free.",
+          "date_iso": "2026-12-31T21:26:00+00:00",
+          "date": "2027-01-01 05:26",
           "source": "WWD"
         },
         {
-          "title": "Ronda Rousey Looks Cozy in Ribbed Mauve Sweater Dress at Ironcrew Season 3 Premiere in Los Angeles",
-          "link": "https://wwd.com/pop-culture/celebrity-news/ronda-rousey-ribbed-sweater-dress-ironcrew-los-angeles-1239516509/",
-          "summary": "The Olympic athlete wore a knit ribbed sweater with a comfy pair of sneaker boots.",
-          "date_iso": "2026-12-30T20:11:39+00:00",
-          "date": "2026-12-31 04:11",
+          "title": "Gen Z’s Changing the Meaning of Active Culture",
+          "link": "https://wwd.com/footwear-news/shoe-industry-news/gen-z-movement-shoes-asics-adidas-adizero-hoka-active-1239516997/",
+          "summary": "Gen Z's focus is on consistency in movement; their top three running shoes in 2026 were the Asics Novablast, Adidas Adiz",
+          "date_iso": "2026-12-31T20:18:46+00:00",
+          "date": "2027-01-01 04:18",
           "source": "WWD"
         },
         {
-          "title": "Kelly Rowland Showcases the Snakeskin Shoe Trend at Lakers Game With Prada Platforms",
-          "link": "https://wwd.com/footwear-news/shoe-trends/kelly-rowland-snakeskin-prada-heels-lakers-game-1239516209/",
-          "summary": "Rowland's platform sandals added a splash of color and pattern to an all-black look.",
-          "date_iso": "2026-12-30T19:54:36+00:00",
-          "date": "2026-12-31 03:54",
+          "title": "The Resale Market Will Continue to Impact Consumer Spending in 2027",
+          "link": "https://wwd.com/fashion-news/fashion-trends/resale-market-fashion-trends-poshmark-2027-1239517273/",
+          "summary": "Poshmark shares insights from its 2026 fashion resale marketplace data and looks ahead to what will drive next year’s tr",
+          "date_iso": "2026-12-31T19:12:11+00:00",
+          "date": "2027-01-01 03:12",
           "source": "WWD"
         },
         {
-          "title": "LVMH and Hermès Heir Nicolas Puech Settle Dispute Over Missing Billions",
-          "link": "https://wwd.com/business-news/legal/lvmh-hermes-heir-nicolas-puech-end-legal-battle-missing-billions-1239516365/",
-          "summary": "Following mediation, both parties have agreed to \"settle any and all disputes between them on mutually acceptable, fair ",
-          "date_iso": "2026-12-30T19:27:50+00:00",
-          "date": "2026-12-31 03:27",
+          "title": "Hunter Schafer’s Style Through the Years: Fashion Futurism, Classic Red Carpet Looks and More",
+          "link": "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-red-carpet-style-through-the-years-1239517128/",
+          "summary": "See how the actress and model's style has evolved over the last few years.",
+          "date_iso": "2026-12-31T18:24:54+00:00",
+          "date": "2027-01-01 02:24",
           "source": "WWD"
         },
         {
-          "title": "Rita Ora Does Dalmatian Print in New York City Ahead of ‘Dick Clark’s New Year’s Rockin’ Eve’ Hosting Stint",
-          "link": "https://wwd.com/pop-culture/celebrity-news/rita-ora-tom-ford-coat-new-years-eve-prep-new-york-city-1239516220/",
-          "summary": "The singer and actress bundled up in a look from Tom Ford's fall 2026 ready-to-wear collection.",
-          "date_iso": "2026-12-30T18:44:09+00:00",
-          "date": "2026-12-31 02:44",
+          "title": "Unifi Secures $80M Credit Facility to Refinance Debt and Advance Turnaround",
+          "link": "https://wwd.com/sourcing-journal/industry-news/unifi-secures-80-million-credit-facility-to-refinance-debt-1239517127/",
+          "summary": "The five-year agreement with The Huntington National Bank simplifies the Repreve maker’s capital structure and lowers in",
+          "date_iso": "2026-12-31T16:28:29+00:00",
+          "date": "2027-01-01 00:28",
           "source": "WWD"
         },
         {
-          "title": "Will Outdoor Consolidation Continue in 2027?",
-          "link": "https://wwd.com/footwear-news/shoe-industry-news/peter-mcgoldrick-consolidation-outdoor-retail-footwear-1239514718/",
-          "summary": "Stifel's Peter McGoldrick said further activity in outdoor retail is likely, and that could be a benefit to footwear bra",
-          "date_iso": "2026-12-30T18:39:59+00:00",
-          "date": "2026-12-31 02:39",
+          "title": "EXCLUSIVE: Chaumet Celebrates Chinese New Year in Joséphine’s Garden",
+          "link": "https://wwd.com/accessories-news/jewelry/chaumet-chinese-new-year-josephines-garden-1239514405/",
+          "summary": "Brand spokesperson Yosh Yu and French artist Jeanne Detallante joined forces in the LVMH-owned jeweler's latest animated",
+          "date_iso": "2026-12-31T16:01:00+00:00",
+          "date": "2027-01-01 00:01",
           "source": "WWD"
         },
         {
-          "title": "Michael Jordan’s Air Jordan 5 Is Starting Off the New Year With a New Paris Saint-Germain Collaboration",
-          "link": "https://wwd.com/footwear-news/sneaker-news/paris-saint-germain-air-jordan-5-retro-off-white-release-date-ju4907-100-1239516274/",
-          "summary": "The partnership's staple sneaker gets a new look for 2027.",
-          "date_iso": "2026-12-30T18:16:57+00:00",
-          "date": "2026-12-31 02:16",
-          "source": "WWD"
-        },
-        {
-          "title": "From Crystal-Encrusted Heels to Metallic Pumps, These Are the Shoes to Wear to Ring in 2027",
-          "link": "https://wwd.com/shop/shop-shoes/new-years-eve-party-shoe-trends-heels-buy-online-1239502121/",
-          "summary": "A well-dressed countdown starts from the ground up, courtesy of the season’s most festive footwear finds.",
-          "date_iso": "2026-12-30T17:32:57+00:00",
-          "date": "2026-12-31 01:32",
+          "title": "Mary J. Blige Closes Out 2026 in Textured Winter Whites and Bottega Veneta Thigh-High Boots",
+          "link": "https://wwd.com/footwear-news/shoe-trends/mary-j-blige-bottega-veneta-boots-winter-fest-2026-1239517073/",
+          "summary": "The singer wore the Italian label’s Canalazzo Intrecciato boots for Hot 97 Winter Fest in Brooklyn, where she shared the",
+          "date_iso": "2026-12-31T16:00:38+00:00",
+          "date": "2027-01-01 00:00",
           "source": "WWD"
         }
       ]
@@ -264,6 +264,30 @@
       "key": "ai",
       "title": "AI 行业",
       "items": [
+        {
+          "title": "2026’s biggest power play",
+          "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of elec",
+          "date_iso": "2026-12-31T17:50:12-05:00",
+          "date": "2027-01-01 06:50",
+          "source": "The Verge AI"
+        },
+        {
+          "title": "AI is coming up with math that even experts find strange",
+          "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+          "date_iso": "2026-12-31T19:27:58+00:00",
+          "date": "2027-01-01 03:27",
+          "source": "TechCrunch AI"
+        },
+        {
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut",
+          "date_iso": "2026-12-31T18:30:00+00:00",
+          "date": "2027-01-01 02:30",
+          "source": "TechCrunch AI"
+        },
         {
           "title": "Claude’s office suite is a logical step toward workplace slopification",
           "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
@@ -319,30 +343,6 @@
           "date_iso": "2026-12-29T18:02:50-05:00",
           "date": "2026-12-30 07:02",
           "source": "The Verge AI"
-        },
-        {
-          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-          "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-          "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate m",
-          "date_iso": "2026-12-29T20:15:00+00:00",
-          "date": "2026-12-30 04:15",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-          "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-          "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the se",
-          "date_iso": "2026-12-29T16:05:00+00:00",
-          "date": "2026-12-30 00:05",
-          "source": "TechCrunch AI"
-        },
-        {
-          "title": "AI will get cheaper to use, and pricier to build, in 2027",
-          "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-          "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pri",
-          "date_iso": "2026-12-29T15:45:00+00:00",
-          "date": "2026-12-29 23:45",
-          "source": "TechCrunch AI"
         }
       ]
     }
